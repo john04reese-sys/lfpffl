@@ -1037,6 +1037,20 @@
  ],
  "headlines": [
   {
+   "id": "sunnight-20261130",
+   "week": 12,
+   "tag": "GAME DAY",
+   "hot": true,
+   "title": "Stone Cold Dons upset Big Dabolls; six Week 12 games final",
+   "dek": "Only the O'Dons-anomaly's game is left for Monday night; the rest of the board is settled.",
+   "body": [
+    "Danny Stevens' Stone Cold Dons came in 2-9 and beat Ben Frey's 7-4 Big Dabolls 132.84 to 108.22. Blake Corum had 28.5, Dak Prescott 25.54. Frey got 32.9 from Jonathan Taylor and not much else.",
+    "Team Goobz posted the week's high, 155.34, against The Overload. Holden Wright put 148.40 on The Park, 43.0 of it from DeVonta Smith. Samuel Vert beat A-Rock Balls 133.56 to 74.30. John Reese has clinched against Elijah Dembe, 128.50 to 93.90, with 71.48 on his bench, and the DBC's lead Brighton Caushaj 109.12 to 52.30 with only Darren Waller left on the other side.",
+    "The remaining suspense belongs to the O'Dons and the anomaly's, separated by 15.74 and one football game."
+   ],
+   "posted": "2026-11-30T18:15:00-05:00"
+  },
+  {
    "id": "beat-20261130-am",
    "week": 12,
    "tag": "GAME DAY",
@@ -6686,79 +6700,79 @@
   }
  ],
  "live": {
-  "week": 10,
-  "status": "final",
-  "updated": "2026-11-17T09:00:00-05:00",
+  "week": 12,
+  "status": "live",
+  "updated": "2026-11-30T18:15:00-05:00",
   "games": [
    {
     "h": "Zach O'Donoghue",
-    "hs": 120.76,
-    "hl": 0,
-    "hpr": 120.76,
-    "a": "Brighton Caushaj",
-    "as": 85.96,
-    "al": 0,
-    "apr": 85.96
-   },
-   {
-    "h": "Christopher Bosefski",
-    "hs": 96.44,
-    "hl": 0,
-    "hpr": 96.44,
-    "a": "lukas bosefski",
-    "as": 100.62,
-    "al": 0,
-    "apr": 100.62
-   },
-   {
-    "h": "Matthew Reese",
-    "hs": 128.12,
-    "hl": 0,
-    "hpr": 128.12,
-    "a": "Danny Stevens",
-    "as": 137.42,
-    "al": 0,
-    "apr": 137.42
-   },
-   {
-    "h": "Elijah Dembe",
-    "hs": 124.46,
-    "hl": 0,
-    "hpr": 124.46,
-    "a": "Samuel Vert",
-    "as": 159.22,
-    "al": 0,
-    "apr": 159.22
-   },
-   {
-    "h": "John Francis",
-    "hs": 122.4,
-    "hl": 0,
-    "hpr": 122.4,
-    "a": "John Reese",
-    "as": 123.4,
-    "al": 0,
-    "apr": 123.4
+    "hs": 107.34,
+    "hl": 1,
+    "hpr": 128.31,
+    "a": "John Francis",
+    "as": 91.6,
+    "al": 3,
+    "apr": 123.92
    },
    {
     "h": "Ben Frey",
-    "hs": 144.18,
+    "hs": 108.22,
     "hl": 0,
-    "hpr": 144.18,
-    "a": "Holden Wright",
-    "as": 82.06,
+    "hpr": 108.22,
+    "a": "Danny Stevens",
+    "as": 132.84,
     "al": 0,
-    "apr": 82.06
+    "apr": 132.84
+   },
+   {
+    "h": "Elijah Dembe",
+    "hs": 93.9,
+    "hl": 0,
+    "hpr": 93.9,
+    "a": "John Reese",
+    "as": 128.5,
+    "al": 1,
+    "apr": 138.85
+   },
+   {
+    "h": "lukas bosefski",
+    "hs": 109.12,
+    "hl": 1,
+    "hpr": 118.14,
+    "a": "Brighton Caushaj",
+    "as": 52.3,
+    "al": 1,
+    "apr": 59.52
    },
    {
     "h": "Alex Reese",
-    "hs": 90.76,
-    "hl": 0,
-    "hpr": 90.76,
-    "a": "Trevor Illson",
-    "as": 173.34,
+    "hs": 74.3,
+    "hl": 1,
+    "hpr": 80.37,
+    "a": "Samuel Vert",
+    "as": 133.56,
     "al": 0,
-    "apr": 173.34
+    "apr": 133.56
+   },
+   {
+    "h": "Matthew Reese",
+    "hs": 80.44,
+    "hl": 0,
+    "hpr": 80.44,
+    "a": "Holden Wright",
+    "as": 148.4,
+    "al": 0,
+    "apr": 148.4
+   },
+   {
+    "h": "Christopher Bosefski",
+    "hs": 155.34,
+    "hl": 0,
+    "hpr": 155.34,
+    "a": "Trevor Illson",
+    "as": 67.84,
+    "al": 2,
+    "apr": 94.71
    }
   ]
  }
