@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Nov 24, 2026",
+  "updated": "Nov 30, 2026",
   "week": 11,
   "next": 12,
   "season": 2026
@@ -1037,112 +1037,17 @@
  ],
  "headlines": [
   {
-   "id": "record-low-20261124",
+   "id": "beat-20261130-am",
    "week": 12,
-   "tag": "RECORD BOOK",
+   "tag": "GAME DAY",
    "hot": true,
-   "title": "48.24. The lowest score in league history.",
-   "dek": "Big Dabolls set a new all-time low against Rat, and even Ben Frey's best possible lineup would have lost by 53.",
+   "title": "Living Room Bowl comes down to Panthers at Bucs",
+   "dek": "The anomaly’s trail the Fighting O'Dons by 15.74 with three Panthers left to play; the O'Dons have one Buccaneer.",
    "body": [
-    "Ben Frey's Big Dabolls scored 48.24 points in Week 11. That's the lowest score in the league's record books, breaking Danny Stevens' 50.6 from Week 6 of 2022. Rat won 119.1 to 48.24, a 70.86-point beating and the biggest margin of the week.",
-    "Look at this lineup. Laquon Treadwell started at flex and scored zero. DK Metcalf: 1.2. Luther Burden III: 3.3. Isaiah Likely: 4.5. Cam Skattebo: 5.8. Jonathan Taylor: 6.7. Trevor Lawrence led the team with 12.74. Devaughn Vele scored 14.6 on the bench, more than any starter Ben played. And it doesn't even matter: the best lineup on the whole roster would have scored 65.64.",
-    "The insane part? Big Dabolls are still 7-4, still the 4th seed and still 99.0% to make the playoffs. Ben clinched a spot in the record book and probably a spot in the bracket the same week. Next up is the Battle For The Park against Danny, the guy whose record he just took."
+    "Every other Week 12 game is settled. The Living Room Bowl, the rubber match between John Francis and Zach O'Donoghue, is not. The O'Dons lead 107.34 to 91.60 behind the Steelers D/ST (26.0) and Chris Olave (19.9), with Bucky Irving still to play. The anomaly’s have Tetairoa McMillan, Bryce Young and the Panthers D/ST left, all in the same game, facing Irving's offense.",
+    "ESPN projects the Carolina trio for 32.4 and Irving for 21.0, which works out to an O'Dons win by about 4.4, wasting Jahmyr Gibbs's 48.2. \"We need a pick-six and a Bucky Irving fumble, ideally the same play,\" a team source said. A win would be the O'Dons' eighth straight. A loss would be the anomaly’s fourth."
    ],
-   "posted": "2026-11-24T10:05:00-05:00"
-  },
-  {
-   "id": "rivalry-week-20261124",
-   "week": 12,
-   "tag": "RIVALRY WEEK",
-   "hot": true,
-   "title": "Rivalry Week is here. All seven of them.",
-   "dek": "Every Week 12 game is a designated rivalry, and three of them have playoff spots riding on them.",
-   "body": [
-    "Every single game in Week 12 is a rivalry game. The headliner is The Man vs The Mouse: Rat (6-5, 6th seed) against Trust The Process (5-6, 9th seed). John leads the series 5-2 and beat Elijah in the 2024 championship, but Elijah took Week 4 this year, 144.12 to 120.82. Rat project 118.6, TTP 115.3. Fifty-four percent Elijah. It's a coin flip with a grudge attached.",
-    "The Uck Bowl is a straight-up play-in game. The Overload (7th seed) and Team Goobz (8th seed) are both 5-6, Bosefski leads the league's most-played rivalry 6-4, and Goobz project 132.8 to 117.0. The Corporate Bowl has Holden's 5th-seeded LSD against Matthew's Park, projected 116.7 to 111.8 for The Park. Matthew leads that series 5-2 and would love nothing more than to wreck Holden's seed.",
-    "The rest: Zach (137.6) against John Francis (112.4) in the Living Room Bowl, Vert (142.3) against A-Rock (117.3) in the Cardio Bowl, Ben (125.5) against Danny (101.6) in the Battle For The Park, and lukas (109.5) against Brighton (92.8) in the Keyboard Bowl. Seven games, seven grudges, one week. Set your lineups, you cowards."
-   ],
-   "posted": "2026-11-24T10:04:00-05:00"
-  },
-  {
-   "id": "recap-20261124-odons",
-   "week": 12,
-   "tag": "WEEK 11 RECAP",
-   "hot": true,
-   "title": "Seven straight. The O'Dons are the best team in this league.",
-   "dek": "153.7 points, the week's high, and the longest active win streak in the league.",
-   "body": [
-    "The Fighting O'Dons scored 153.7 against Aaron Rodgers LSD, the highest score of Week 11, and won their seventh straight game. That ties Alex Reese and Ben Frey for the second-longest win streak in league history, two behind Brighton Caushaj's 9. CeeDee Lamb scored 30.2, Chris Olave scored 19.2 in his first game since the trade, and Breece Hall and Bucky Irving put up 19 apiece.",
-    "Zach is 8-3 with 1,436.2 points, the most in the league, and a 102-41 all-play record that's 13 wins better than anybody else's. Playoff odds: 100%. No. 1 seed odds: 28.5%.",
-    "Holden deserves a moment of silence. LSD scored 127.34, the third-highest score of the week, and lost by 26.36. Jonah Coleman scored 34.9 in a losing effort. That's what happens when you draw the O'Dons."
-   ],
-   "posted": "2026-11-24T10:03:00-05:00"
-  },
-  {
-   "id": "race-20261124",
-   "week": 12,
-   "tag": "PLAYOFF RACE",
-   "hot": false,
-   "title": "Five teams at 5-6, and Trust The Process just fell out of the top 8",
-   "dek": "Seeds 7 through 11 are all 5-6. Three weeks left.",
-   "body": [
-    "The Park beat Trust The Process 101.6 to 71.5, TTP's worst score of the season. Jaxon Smith-Njigba was on bye and Bo Nix managed 11.5, and even the best possible lineup on the roster would have scored 72.2. TTP fell from 8th to 9th. The Overload lost 99.12 to 87.86 to Jalen rams me, the lowest-scoring team in the league, and dropped from 6th to 7th. Team Goobz beat The anomaly's and jumped from 10th to 8th.",
-    "By ESPN's seeds, it's The Overload 7th, Goobz 8th, TTP 9th, The anomaly's 10th and Jalen rams me 11th, all at 5-6. Our 20,000 simulations: Goobz 79.2%, Overload 57.6%, TTP 51.5%, anomaly 25.1%, Jalen 21.9%. Above them, Aaron Rodgers LSD (79.1%) and Rat (84.5%) are 6-5 and not safe either.",
-    "At the top, Vert dropped 126.46 on the No. 1 seed and won their fifth straight. The DBC's scored 67.08 and are still 9-2 and the No. 1 seed, with 51.2% odds to stay there. The O'Dons are at 28.5% and Vert 19.6%."
-   ],
-   "posted": "2026-11-24T10:02:00-05:00"
-  },
-  {
-   "id": "crime-20261124-arock",
-   "week": 12,
-   "tag": "BENCH CRIME",
-   "hot": false,
-   "title": "Alex Reese won by 22 and still left 29.8 points on the bench",
-   "dek": "Mike Evans scored 22.9 on the bench while the Buccaneers D/ST started and scored −1.",
-   "body": [
-    "A-Rock Balls beat Stone Cold Dons 109.66 to 87.4, which is great, because otherwise this would be a felony. Mike Evans scored 22.9 on the bench. Xavier Worthy scored 11.8 on the bench. The Ravens D/ST scored 9 on the bench while the Buccaneers D/ST started and scored −1. The best lineup would have scored 139.46. That's 29.8 points left on the table, the worst bench job of Week 11.",
-    "The Park won too, no thanks to the lineup: Brock Bowers started at flex and scored zero while Justice Hill dropped 17.6 on the bench. Holden started Caleb Williams (14.34) over Justin Herbert (22.44). And Danny Stevens left Antonio Williams' 21.2 on the bench in a game where Dak Prescott scored 35.9, the best individual score of the week. None of those benchings flipped a result. They just look terrible."
-   ],
-   "posted": "2026-11-24T10:01:00-05:00"
-  },
-  {
-   "id": "trade-t63-20261124",
-   "week": 12,
-   "tag": "TRADE WIRE",
-   "hot": true,
-   "title": "Goobz cash two vets for Jaylen Warren and grab a B+",
-   "dek": "Team Goobz turn Davante Adams and David Montgomery into Jaylen Warren for a B+ (+12.2), while the 9-1 DBC's settle for a C+ (-1.2).",
-   "body": [
-    "Trade No. 63 hit at 3 a.m. Tuesday, and Team Goobz played it like a front office that's sick of roster clutter. They shipped Davante Adams and David Montgomery to The DBC's for Jaylen Warren, a two-for-one consolidation that projects to win them lineup points every week from here. Warren's rest-of-season projection is 103.4. Adams sits at 81.5 and Montgomery at 76.0.",
-    "That's +12.2 and a B+ for Goobz. The DBC's get two names and a C+ (-1.2), which is basically a wash for a 9-1 team that didn't need to blink. Adams had a Week 11 bye, and Montgomery put up 15.4."
-   ],
-   "posted": "2026-11-24T09:58:01-05:00"
-  },
-  {
-   "id": "trade-t62-20261121",
-   "week": 11,
-   "tag": "TRADE WIRE",
-   "hot": true,
-   "title": "Rat flip Chris Olave into DJ Moore plus a TE fix",
-   "dek": "Rat land DJ Moore, Chig Okonkwo and Terrance Ferguson for Chris Olave and a B+ (+20.6); the Fighting O'Dons get a C+ (-0.3).",
-   "body": [
-    "Rat finally won a trade, and it wasn't close. Trade No. 62 sent Chris Olave to the Fighting O'Dons for DJ Moore, Chig Okonkwo and Terrance Ferguson. The tight end piece is what makes it: Okonkwo put up 10.6 in Week 11 and projects 69.4 the rest of the way, and Rat's lineup needed that bad. Moore scored 23.1 in Week 11, Olave 19.2.",
-    "Olave still projects higher than Moore (104.6 to 94.3), so the O'Dons don't get robbed, just a C+ at -0.3. Ferguson projects 0.0 and is already back on waivers. Rat take a B+ (+20.6) and climb off a ledger that sat at -114.0."
-   ],
-   "posted": "2026-11-24T09:58:01-05:00"
-  },
-  {
-   "id": "trade-t61-20261118",
-   "week": 11,
-   "tag": "TRADE WIRE",
-   "hot": true,
-   "title": "The Park buy Kirk Cousins with Rome Odunze, grade B+",
-   "dek": "The Park land Kirk Cousins for Rome Odunze and earn a B+ (+16.8); Vert get a C+ (+0.8) for moving a backup QB.",
-   "body": [
-    "The Park had a quarterback problem, and Trade No. 61 fixed it. Drake Maye projects 0.0 the rest of the way, so The Park sent Rome Odunze to Vert for Kirk Cousins, whose 113.3 rest-of-season projection makes him their starter. Cousins scored 7.4 in Week 11; Odunze scored 8.5.",
-    "That's +16.8 and a B+ for The Park. Vert get a C+ (+0.8) for cashing in a QB who was never sitting ahead of Patrick Mahomes. Odunze projects 74.4 the rest of the way, which adds receiver depth for Vert without moving their starting lineup much."
-   ],
-   "posted": "2026-11-24T09:58:01-05:00"
+   "posted": "2026-11-30T18:15:00-05:00"
   }
  ],
  "storylines": [
@@ -5826,6 +5731,114 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "record-low-20261124",
+   "week": 12,
+   "tag": "RECORD BOOK",
+   "hot": true,
+   "title": "48.24. The lowest score in league history.",
+   "dek": "Big Dabolls set a new all-time low against Rat, and even Ben Frey's best possible lineup would have lost by 53.",
+   "body": [
+    "Ben Frey's Big Dabolls scored 48.24 points in Week 11. That's the lowest score in the league's record books, breaking Danny Stevens' 50.6 from Week 6 of 2022. Rat won 119.1 to 48.24, a 70.86-point beating and the biggest margin of the week.",
+    "Look at this lineup. Laquon Treadwell started at flex and scored zero. DK Metcalf: 1.2. Luther Burden III: 3.3. Isaiah Likely: 4.5. Cam Skattebo: 5.8. Jonathan Taylor: 6.7. Trevor Lawrence led the team with 12.74. Devaughn Vele scored 14.6 on the bench, more than any starter Ben played. And it doesn't even matter: the best lineup on the whole roster would have scored 65.64.",
+    "The insane part? Big Dabolls are still 7-4, still the 4th seed and still 99.0% to make the playoffs. Ben clinched a spot in the record book and probably a spot in the bracket the same week. Next up is the Battle For The Park against Danny, the guy whose record he just took."
+   ],
+   "posted": "2026-11-24T10:05:00-05:00"
+  },
+  {
+   "id": "rivalry-week-20261124",
+   "week": 12,
+   "tag": "RIVALRY WEEK",
+   "hot": true,
+   "title": "Rivalry Week is here. All seven of them.",
+   "dek": "Every Week 12 game is a designated rivalry, and three of them have playoff spots riding on them.",
+   "body": [
+    "Every single game in Week 12 is a rivalry game. The headliner is The Man vs The Mouse: Rat (6-5, 6th seed) against Trust The Process (5-6, 9th seed). John leads the series 5-2 and beat Elijah in the 2024 championship, but Elijah took Week 4 this year, 144.12 to 120.82. Rat project 118.6, TTP 115.3. Fifty-four percent Elijah. It's a coin flip with a grudge attached.",
+    "The Uck Bowl is a straight-up play-in game. The Overload (7th seed) and Team Goobz (8th seed) are both 5-6, Bosefski leads the league's most-played rivalry 6-4, and Goobz project 132.8 to 117.0. The Corporate Bowl has Holden's 5th-seeded LSD against Matthew's Park, projected 116.7 to 111.8 for The Park. Matthew leads that series 5-2 and would love nothing more than to wreck Holden's seed.",
+    "The rest: Zach (137.6) against John Francis (112.4) in the Living Room Bowl, Vert (142.3) against A-Rock (117.3) in the Cardio Bowl, Ben (125.5) against Danny (101.6) in the Battle For The Park, and lukas (109.5) against Brighton (92.8) in the Keyboard Bowl. Seven games, seven grudges, one week. Set your lineups, you cowards."
+   ],
+   "posted": "2026-11-24T10:04:00-05:00"
+  },
+  {
+   "id": "recap-20261124-odons",
+   "week": 12,
+   "tag": "WEEK 11 RECAP",
+   "hot": true,
+   "title": "Seven straight. The O'Dons are the best team in this league.",
+   "dek": "153.7 points, the week's high, and the longest active win streak in the league.",
+   "body": [
+    "The Fighting O'Dons scored 153.7 against Aaron Rodgers LSD, the highest score of Week 11, and won their seventh straight game. That ties Alex Reese and Ben Frey for the second-longest win streak in league history, two behind Brighton Caushaj's 9. CeeDee Lamb scored 30.2, Chris Olave scored 19.2 in his first game since the trade, and Breece Hall and Bucky Irving put up 19 apiece.",
+    "Zach is 8-3 with 1,436.2 points, the most in the league, and a 102-41 all-play record that's 13 wins better than anybody else's. Playoff odds: 100%. No. 1 seed odds: 28.5%.",
+    "Holden deserves a moment of silence. LSD scored 127.34, the third-highest score of the week, and lost by 26.36. Jonah Coleman scored 34.9 in a losing effort. That's what happens when you draw the O'Dons."
+   ],
+   "posted": "2026-11-24T10:03:00-05:00"
+  },
+  {
+   "id": "race-20261124",
+   "week": 12,
+   "tag": "PLAYOFF RACE",
+   "hot": false,
+   "title": "Five teams at 5-6, and Trust The Process just fell out of the top 8",
+   "dek": "Seeds 7 through 11 are all 5-6. Three weeks left.",
+   "body": [
+    "The Park beat Trust The Process 101.6 to 71.5, TTP's worst score of the season. Jaxon Smith-Njigba was on bye and Bo Nix managed 11.5, and even the best possible lineup on the roster would have scored 72.2. TTP fell from 8th to 9th. The Overload lost 99.12 to 87.86 to Jalen rams me, the lowest-scoring team in the league, and dropped from 6th to 7th. Team Goobz beat The anomaly's and jumped from 10th to 8th.",
+    "By ESPN's seeds, it's The Overload 7th, Goobz 8th, TTP 9th, The anomaly's 10th and Jalen rams me 11th, all at 5-6. Our 20,000 simulations: Goobz 79.2%, Overload 57.6%, TTP 51.5%, anomaly 25.1%, Jalen 21.9%. Above them, Aaron Rodgers LSD (79.1%) and Rat (84.5%) are 6-5 and not safe either.",
+    "At the top, Vert dropped 126.46 on the No. 1 seed and won their fifth straight. The DBC's scored 67.08 and are still 9-2 and the No. 1 seed, with 51.2% odds to stay there. The O'Dons are at 28.5% and Vert 19.6%."
+   ],
+   "posted": "2026-11-24T10:02:00-05:00"
+  },
+  {
+   "id": "crime-20261124-arock",
+   "week": 12,
+   "tag": "BENCH CRIME",
+   "hot": false,
+   "title": "Alex Reese won by 22 and still left 29.8 points on the bench",
+   "dek": "Mike Evans scored 22.9 on the bench while the Buccaneers D/ST started and scored −1.",
+   "body": [
+    "A-Rock Balls beat Stone Cold Dons 109.66 to 87.4, which is great, because otherwise this would be a felony. Mike Evans scored 22.9 on the bench. Xavier Worthy scored 11.8 on the bench. The Ravens D/ST scored 9 on the bench while the Buccaneers D/ST started and scored −1. The best lineup would have scored 139.46. That's 29.8 points left on the table, the worst bench job of Week 11.",
+    "The Park won too, no thanks to the lineup: Brock Bowers started at flex and scored zero while Justice Hill dropped 17.6 on the bench. Holden started Caleb Williams (14.34) over Justin Herbert (22.44). And Danny Stevens left Antonio Williams' 21.2 on the bench in a game where Dak Prescott scored 35.9, the best individual score of the week. None of those benchings flipped a result. They just look terrible."
+   ],
+   "posted": "2026-11-24T10:01:00-05:00"
+  },
+  {
+   "id": "trade-t63-20261124",
+   "week": 12,
+   "tag": "TRADE WIRE",
+   "hot": true,
+   "title": "Goobz cash two vets for Jaylen Warren and grab a B+",
+   "dek": "Team Goobz turn Davante Adams and David Montgomery into Jaylen Warren for a B+ (+12.2), while the 9-1 DBC's settle for a C+ (-1.2).",
+   "body": [
+    "Trade No. 63 hit at 3 a.m. Tuesday, and Team Goobz played it like a front office that's sick of roster clutter. They shipped Davante Adams and David Montgomery to The DBC's for Jaylen Warren, a two-for-one consolidation that projects to win them lineup points every week from here. Warren's rest-of-season projection is 103.4. Adams sits at 81.5 and Montgomery at 76.0.",
+    "That's +12.2 and a B+ for Goobz. The DBC's get two names and a C+ (-1.2), which is basically a wash for a 9-1 team that didn't need to blink. Adams had a Week 11 bye, and Montgomery put up 15.4."
+   ],
+   "posted": "2026-11-24T09:58:01-05:00"
+  },
+  {
+   "id": "trade-t62-20261121",
+   "week": 11,
+   "tag": "TRADE WIRE",
+   "hot": true,
+   "title": "Rat flip Chris Olave into DJ Moore plus a TE fix",
+   "dek": "Rat land DJ Moore, Chig Okonkwo and Terrance Ferguson for Chris Olave and a B+ (+20.6); the Fighting O'Dons get a C+ (-0.3).",
+   "body": [
+    "Rat finally won a trade, and it wasn't close. Trade No. 62 sent Chris Olave to the Fighting O'Dons for DJ Moore, Chig Okonkwo and Terrance Ferguson. The tight end piece is what makes it: Okonkwo put up 10.6 in Week 11 and projects 69.4 the rest of the way, and Rat's lineup needed that bad. Moore scored 23.1 in Week 11, Olave 19.2.",
+    "Olave still projects higher than Moore (104.6 to 94.3), so the O'Dons don't get robbed, just a C+ at -0.3. Ferguson projects 0.0 and is already back on waivers. Rat take a B+ (+20.6) and climb off a ledger that sat at -114.0."
+   ],
+   "posted": "2026-11-24T09:58:01-05:00"
+  },
+  {
+   "id": "trade-t61-20261118",
+   "week": 11,
+   "tag": "TRADE WIRE",
+   "hot": true,
+   "title": "The Park buy Kirk Cousins with Rome Odunze, grade B+",
+   "dek": "The Park land Kirk Cousins for Rome Odunze and earn a B+ (+16.8); Vert get a C+ (+0.8) for moving a backup QB.",
+   "body": [
+    "The Park had a quarterback problem, and Trade No. 61 fixed it. Drake Maye projects 0.0 the rest of the way, so The Park sent Rome Odunze to Vert for Kirk Cousins, whose 113.3 rest-of-season projection makes him their starter. Cousins scored 7.4 in Week 11; Odunze scored 8.5.",
+    "That's +16.8 and a B+ for The Park. Vert get a C+ (+0.8) for cashing in a QB who was never sitting ahead of Patrick Mahomes. Odunze projects 74.4 the rest of the way, which adds receiver depth for Vert without moving their starting lineup much."
+   ],
+   "posted": "2026-11-24T09:58:01-05:00"
+  },
   {
    "id": "draft-capital-20261117",
    "week": 11,
