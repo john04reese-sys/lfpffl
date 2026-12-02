@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Nov 30, 2026",
+  "updated": "Dec 2, 2026",
   "week": 11,
   "next": 12,
   "season": 2026
@@ -1036,6 +1036,19 @@
   }
  ],
  "headlines": [
+  {
+   "id": "beat-20261202-am",
+   "week": 13,
+   "tag": "THROWBACK",
+   "hot": false,
+   "title": "Dec. 15, 2024: The 6-8 eighth seed drops 170.7 on the No. 1 seed",
+   "dek": "Matthew Reese's The Park beat 10-4 Jalen rams me 170.70 to 102.74 in the 2024 quarterfinals, with 41.06 points of Jared Goff on the bench.",
+   "body": [
+    "The Park backed into the 2024 playoffs as the No. 8 seed at 6-8, with 1,544.02 points, the fewest of the eight playoff teams. Then Davante Adams put up 42.8, Lamar Jackson 36.1, Jahmyr Gibbs 28.4 and Jerry Jeudy 21.8, and Brighton Caushaj's top-seeded team lost by 67.96. The backup quarterback, Jared Goff, scored 41.06 on the bench. Brighton, for his part, started Gus Edwards (2.3) over Ameer Abdullah (19.6) and Jerome Ford (18.4).",
+    "Rat ended the run in the semifinal, 132.54 to 121.38. Matthew then took third place by beating Vert 82.32 to 82.18, a 0.14-point win with Gibbs (26.3) and Jeudy (21.4) both on his bench. That was two years ago. Today The Park are 3-9 and mathematically out, because this year 6-8 wasn't going to be available either."
+   ],
+   "posted": "2026-12-02T16:51:56-05:00"
+  },
   {
    "id": "sunnight-20261130",
    "week": 12,
