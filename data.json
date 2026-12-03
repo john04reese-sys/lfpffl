@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 2, 2026",
+  "updated": "Dec 3, 2026",
   "week": 11,
   "next": 12,
   "season": 2026
@@ -1036,6 +1036,19 @@
   }
  ],
  "headlines": [
+  {
+   "id": "beat-20261203-am",
+   "week": 13,
+   "tag": "BEAT REPORT",
+   "hot": true,
+   "title": "Big Dabolls sign both sides of Eagles-Cardinals with Taylor on bye",
+   "dek": "Ben Frey added Will Shipley and the Cardinals defense on Wednesday, with Jonathan Taylor's 17.1 points a game sitting out Week 13 against 9-3 Vert.",
+   "body": [
+    "Jonathan Taylor leads the Big Dabolls with 205.5 points, and the Colts are on bye this week. So on Wednesday Ben Frey went shopping and came back with Eagles running back Will Shipley (3.6 a game) and the Cardinals defense (2.8 a game), who play each other in Arizona on Sunday. “Whoever wins, we've got a guy on that side,” a team source said.",
+    "Devin Singletary, at 5.6 a game, currently holds an RB slot. The 7-5 Dabolls have lost two straight, one of them the 48.24 now in the record book, and draw 9-3 Vert next."
+   ],
+   "posted": "2026-12-03T15:36:44-05:00"
+  },
   {
    "id": "beat-20261202-am",
    "week": 13,
