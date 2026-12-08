@@ -1,9 +1,9 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 5, 2026",
-  "week": 11,
-  "next": 12,
+  "updated": "Dec 8, 2026",
+  "week": 13,
+  "next": 14,
   "season": 2026
  },
  "standings": [
@@ -11,28 +11,27 @@
    "id": 1,
    "team": "Fighting O'Dons",
    "owner": "Zach O'Donoghue",
-   "w": 8,
+   "w": 10,
    "l": 3,
-   "pf": 1436.2,
-   "pa": 1147.0,
-   "streak": "W7",
+   "pf": 1672.8,
+   "pa": 1375.3,
+   "streak": "W9",
    "ap": [
-    102,
-    41
+    116,
+    53
    ],
    "med": [
-    7,
-    4
+    8,
+    5
    ],
-   "xW": 7.85,
-   "luck": 0.15,
-   "last3": 142.2,
+   "xW": 8.92,
+   "luck": 1.08,
+   "last3": 130.1,
    "hi": 153.7,
    "lo": 74.8,
-   "ros": 915,
-   "proj12": 137.6,
+   "ros": 626,
    "po": 100.0,
-   "seed1": 28.5,
+   "seed1": 64.6,
    "pr": 1,
    "scores": [
     114.96,
@@ -45,37 +44,39 @@
     143.78,
     152.04,
     120.76,
-    153.7
+    153.7,
+    137.04,
+    99.54
    ],
-   "blurb": "Seven straight wins. 8-3, a league-best 1,436.2 points and a 102-41 all-play record that's 13 wins better than anybody else's. Hung the week-high 153.7 on Aaron Rodgers LSD with CeeDee Lamb going for 30.2 and Chris Olave adding 19.2 in his first game since the trade. 100% playoff odds, 28.5% for the No. 1 seed. Still No. 1.",
-   "seed": 2
+   "blurb": "Nine straight wins, tying the league record. 10-3, a league-best 1,672.8 points (73.8 more than anybody else) and a 116-53 all-play record. Beat Trust The Process by 3.72 with Chris Olave contributing 1.9, because sometimes the streak just wants to live. 64.6% for the No. 1 seed. Still No. 1.",
+   "seed": 2,
+   "proj14": 116
   },
   {
    "id": 4,
    "team": "Vert",
    "owner": "Samuel Vert",
-   "w": 8,
-   "l": 3,
-   "pf": 1361.7,
-   "pa": 1151.6,
-   "streak": "W5",
+   "w": 9,
+   "l": 4,
+   "pf": 1599.0,
+   "pa": 1334.7,
+   "streak": "L1",
    "ap": [
-    87,
-    56
+    101,
+    68
    ],
    "med": [
-    8,
-    3
+    9,
+    4
    ],
-   "xW": 6.69,
-   "luck": 1.31,
-   "last3": 143.4,
+   "xW": 7.77,
+   "luck": 1.23,
+   "last3": 121.2,
    "hi": 161.6,
    "lo": 85.6,
-   "ros": 943,
-   "proj12": 142.3,
+   "ros": 644,
    "po": 100.0,
-   "seed1": 19.6,
+   "seed1": 1.1,
    "pr": 2,
    "scores": [
     96.36,
@@ -88,81 +89,40 @@
     117.18,
     144.38,
     159.22,
-    126.46
+    126.46,
+    133.56,
+    103.7
    ],
-   "blurb": "Five straight wins and the hottest team in the league over the last three weeks (143.4 a game). Dropped 126.46 on the No. 1 seed with Javonte Williams (24.1) and Patrick Mahomes (24.96) doing the damage. 8-3, locked in at 100%, and the best rest-of-season roster on the board.",
-   "seed": 3
-  },
-  {
-   "id": 10,
-   "team": "The Overload",
-   "owner": "Trevor Illson",
-   "w": 5,
-   "l": 6,
-   "pf": 1357.1,
-   "pa": 1211.5,
-   "streak": "L1",
-   "ap": [
-    89,
-    54
-   ],
-   "med": [
-    7,
-    4
-   ],
-   "xW": 6.85,
-   "luck": -1.85,
-   "last3": 123.8,
-   "hi": 173.3,
-   "lo": 87.9,
-   "ros": 849,
-   "proj12": 117,
-   "po": 57.6,
-   "seed1": 0.0,
-   "pr": 3,
-   "scores": [
-    137.36,
-    131.62,
-    152.46,
-    110.32,
-    91.48,
-    116.5,
-    125.72,
-    120.26,
-    110.16,
-    173.34,
-    87.86
-   ],
-   "blurb": "The most frustrating team in the league. 1,357.1 points (third-most), an 89-54 all-play record (second-best), and a 5-6 record after scoring 87.86 and losing to the worst-scoring team in the league. Luck is −1.85 wins. Seed 7, 57.6% odds, and Week 12 is the Uck Bowl against the team right behind them.",
-   "seed": 7
+   "blurb": "9-4, 1,599.0 points, second in the league. Lost to Big Dabolls with Rome Odunze (29.9) and RJ Harvey (17.6) on the bench; the optimal lineup (136.6) wins by 23.84. Second-best rest-of-season roster (644) and locked in as the No. 3 seed. Set the lineup, Samuel.",
+   "seed": 3,
+   "proj14": 121.5
   },
   {
    "id": 3,
    "team": "Team Goobz",
    "owner": "Christopher Bosefski",
-   "w": 5,
+   "w": 7,
    "l": 6,
-   "pf": 1252.6,
-   "pa": 1292.6,
-   "streak": "W1",
+   "pf": 1521.9,
+   "pa": 1477.1,
+   "streak": "W3",
    "ap": [
-    75,
-    68
+    97,
+    72
    ],
    "med": [
-    6,
+    8,
     5
    ],
-   "xW": 5.77,
-   "luck": -0.77,
-   "last3": 117.2,
+   "xW": 7.46,
+   "luck": -0.46,
+   "last3": 133.0,
    "hi": 156.8,
    "lo": 84.4,
-   "ros": 923,
-   "proj12": 132.8,
-   "po": 79.2,
+   "ros": 656,
+   "po": 86.7,
    "seed1": 0.0,
-   "pr": 4,
+   "pr": 3,
    "scores": [
     156.8,
     91,
@@ -174,79 +134,128 @@
     84.4,
     125.36,
     96.44,
-    129.66
+    129.66,
+    155.34,
+    114.02
    ],
-   "blurb": "Beat The anomaly's 129.66 to 117.76 behind Travis Kelce's 25.4, climbed into the 8th seed, and then flipped David Montgomery and an injured Davante Adams for Jaylen Warren early Tuesday morning. Second-best rest-of-season roster (923) and 79.2% playoff odds. Dangerous.",
-   "seed": 8
+   "blurb": "Three straight wins, the Week 12 high (155.34) and the best rest-of-season roster in the league (656). 7-6, seed 7, 86.7% playoff odds. Justin Jefferson went for 40.9 in Week 13 while 33.4 points sat on the bench. Beat Jalen rams me and they're in.",
+   "seed": 7,
+   "proj14": 126
   },
   {
-   "id": 14,
-   "team": "The DBC's",
-   "owner": "lukas bosefski",
-   "w": 9,
-   "l": 2,
-   "pf": 1306.7,
-   "pa": 1131.1,
-   "streak": "L1",
+   "id": 12,
+   "team": "Aaron Rodgers LSD",
+   "owner": "Holden Wright",
+   "w": 8,
+   "l": 5,
+   "pf": 1445.2,
+   "pa": 1358.1,
+   "streak": "W2",
    "ap": [
-    85,
-    58
+    87,
+    82
    ],
    "med": [
-    6,
+    8,
     5
    ],
-   "xW": 6.54,
-   "luck": 2.46,
-   "last3": 95.8,
-   "hi": 160.1,
-   "lo": 67.1,
-   "ros": 738,
-   "proj12": 109.5,
+   "xW": 6.69,
+   "luck": 1.31,
+   "last3": 132.4,
+   "hi": 148.4,
+   "lo": 82.1,
+   "ros": 580,
    "po": 100.0,
-   "seed1": 51.2,
+   "seed1": 0.0,
+   "pr": 4,
+   "scores": [
+    122.96,
+    95.82,
+    129.14,
+    82.46,
+    98.12,
+    92.6,
+    83.22,
+    134.88,
+    126.66,
+    82.06,
+    127.34,
+    148.4,
+    121.56
+   ],
+   "blurb": "Two straight wins: 148.4 over The Park, then 121.56 to knock off the No. 1 seed. 8-5, clinched, seed 5, averaging 132.4 over the last three weeks. DeVonta Smith dropped 43 in Week 12. Nobody wants this team in the bracket.",
+   "seed": 5,
+   "proj14": 116.9
+  },
+  {
+   "id": 10,
+   "team": "The Overload",
+   "owner": "Trevor Illson",
+   "w": 5,
+   "l": 8,
+   "pf": 1588.6,
+   "pa": 1493.5,
+   "streak": "L3",
+   "ap": [
+    104,
+    65
+   ],
+   "med": [
+    8,
+    5
+   ],
+   "xW": 8.0,
+   "luck": -3.0,
+   "last3": 106.5,
+   "hi": 173.3,
+   "lo": 87.9,
+   "ros": 609,
+   "po": 0.0,
+   "seed1": 0.0,
    "pr": 5,
    "scores": [
-    160.1,
-    104.78,
-    104.2,
-    128.14,
-    126.04,
-    128.36,
-    135.02,
-    132.74,
-    119.6,
-    100.62,
-    67.08
+    137.36,
+    131.62,
+    152.46,
+    110.32,
+    91.48,
+    116.5,
+    125.72,
+    120.26,
+    110.16,
+    173.34,
+    87.86,
+    111.84,
+    119.68
    ],
-   "blurb": "9-2 and the No. 1 seed, and they look like hell. 67.08 against Vert, a last-three average of 95.8, and Jared Goff's 20.36 sat on the bench while Tyler Shough started. Luck is +2.46 wins, the most in the league. Still 51.2% to finish first, which says more about the schedule than the roster.",
-   "seed": 1
+   "blurb": "Fifth in power, eliminated in real life. 104-65 all-play (second-best), 1,588.6 points (third-most), 5-8 after three straight losses, −3.00 luck. Lost the elimination game to Rat by 6.94 with Chad Ryland's 16 on the bench. The best team that isn't making the playoffs.",
+   "seed": 11,
+   "proj14": 119.7
   },
   {
    "id": 9,
    "team": "Rat",
    "owner": "Elijah Dembe",
-   "w": 6,
-   "l": 5,
-   "pf": 1190.3,
-   "pa": 1177.2,
+   "w": 7,
+   "l": 6,
+   "pf": 1410.8,
+   "pa": 1445.8,
    "streak": "W1",
    "ap": [
-    65,
-    78
+    80,
+    89
    ],
    "med": [
-    7,
-    4
+    8,
+    5
    ],
-   "xW": 5.0,
-   "luck": 1.0,
-   "last3": 124.3,
+   "xW": 6.15,
+   "luck": 0.85,
+   "last3": 113.2,
    "hi": 144.1,
    "lo": 53.1,
-   "ros": 839,
-   "proj12": 118.6,
-   "po": 84.5,
+   "ros": 621,
+   "po": 100.0,
    "seed1": 0.0,
    "pr": 6,
    "scores": [
@@ -260,79 +269,83 @@
     53.06,
     129.48,
     124.46,
-    119.1
+    119.1,
+    93.9,
+    126.62
    ],
-   "blurb": "Rat smoked Big Dabolls 119.1 to 48.24, and the new guy did his job: DJ Moore scored 23.1 in his first game since the Olave trade. 6-5, the 6th seed, 84.5% playoff odds and 7-4 against the weekly median. Next up: The Man vs The Mouse.",
-   "seed": 6
+   "blurb": "Clinched. Beat The Overload 126.62 to 119.68 with Carnell Tate (30.7) and Brock Purdy (29.32). 7-6, seed 6, a week after getting run over 148.9 to 93.9 in The Man vs The Mouse.",
+   "seed": 6,
+   "proj14": 122
   },
   {
-   "id": 8,
-   "team": "Big Dabolls",
-   "owner": "Ben Frey",
-   "w": 7,
-   "l": 4,
-   "pf": 1197.0,
-   "pa": 1120.7,
+   "id": 14,
+   "team": "The DBC's",
+   "owner": "lukas bosefski",
+   "w": 10,
+   "l": 3,
+   "pf": 1518.2,
+   "pa": 1307.4,
    "streak": "L1",
    "ap": [
-    73,
-    70
+    97,
+    72
    ],
    "med": [
-    5,
+    7,
     6
    ],
-   "xW": 5.62,
-   "luck": 1.38,
-   "last3": 109.1,
-   "hi": 150.6,
-   "lo": 48.2,
-   "ros": 797,
-   "proj12": 125.5,
-   "po": 99.0,
-   "seed1": 0.6,
+   "xW": 7.46,
+   "luck": 2.54,
+   "last3": 92.9,
+   "hi": 160.1,
+   "lo": 67.1,
+   "ros": 531,
+   "po": 100.0,
+   "seed1": 34.3,
    "pr": 7,
    "scores": [
-    139.4,
-    78.36,
-    106.88,
-    101.88,
-    150.64,
-    131.04,
-    85.66,
-    75.9,
-    134.78,
-    144.18,
-    48.24
+    160.1,
+    104.78,
+    104.2,
+    128.14,
+    126.04,
+    128.36,
+    135.02,
+    132.74,
+    119.6,
+    100.62,
+    67.08,
+    137.32,
+    74.22
    ],
-   "blurb": "Scored 48.24. That's the lowest score in league history. Laquon Treadwell started at flex and scored zero, and the best lineup on the roster would've scored 65.64. Somehow still 7-4, the 4th seed, and 99.0% to make the playoffs. Ranked this low because of how they're playing, not where they sit.",
-   "seed": 4
+   "blurb": "The No. 1 seed and seventh in the power rankings. 10-3 with +2.54 luck, the most in the league, on a 97-72 all-play record. Scored 74.22 against LSD with Jalen Coker at 2 and the Commanders D/ST at zero. Holds the tiebreaker over the O'Dons; beat A-Rock Balls and the top seed is theirs.",
+   "seed": 1,
+   "proj14": 94.4
   },
   {
    "id": 13,
    "team": "The anomaly’s",
    "owner": "John Francis",
-   "w": 5,
-   "l": 6,
-   "pf": 1242.8,
-   "pa": 1313.6,
-   "streak": "L3",
+   "w": 6,
+   "l": 7,
+   "pf": 1484.1,
+   "pa": 1511,
+   "streak": "W1",
    "ap": [
-    74,
-    69
+    87,
+    82
    ],
    "med": [
-    6,
-    5
+    7,
+    6
    ],
-   "xW": 5.69,
+   "xW": 6.69,
    "luck": -0.69,
-   "last3": 110.0,
+   "last3": 119.7,
    "hi": 153.8,
    "lo": 70.9,
-   "ros": 785,
-   "proj12": 112.4,
-   "po": 25.1,
+   "ros": 573,
+   "po": 16.3,
    "seed1": 0.0,
    "pr": 8,
    "scores": [
@@ -346,81 +359,40 @@
     118.06,
     89.72,
     122.4,
-    117.76
+    117.76,
+    132.46,
+    108.9
    ],
-   "blurb": "Three straight losses. Scored 117.76, more than half the league, and lost anyway to Goobz. 5-6, the 10th seed, and 25.1% playoff odds. They've had 1,313.6 points scored against them, third-most in the league. Need the Living Room Bowl against the hottest team in the league.",
-   "seed": 10
-  },
-  {
-   "id": 12,
-   "team": "Aaron Rodgers LSD",
-   "owner": "Holden Wright",
-   "w": 6,
-   "l": 5,
-   "pf": 1175.3,
-   "pa": 1203.4,
-   "streak": "L2",
-   "ap": [
-    65,
-    78
-   ],
-   "med": [
-    6,
-    5
-   ],
-   "xW": 5.0,
-   "luck": 1.0,
-   "last3": 112.0,
-   "hi": 134.9,
-   "lo": 82.1,
-   "ros": 780,
-   "proj12": 111.8,
-   "po": 79.1,
-   "seed1": 0.0,
-   "pr": 9,
-   "scores": [
-    122.96,
-    95.82,
-    129.14,
-    82.46,
-    98.12,
-    92.6,
-    83.22,
-    134.88,
-    126.66,
-    82.06,
-    127.34
-   ],
-   "blurb": "Scored 127.34, the third-highest score of the week, and lost by 26.36 because they drew the O'Dons. Jonah Coleman went for 34.9 in a loss. Justin Herbert's 22.44 sat on the bench while Caleb Williams started and scored 14.34. 6-5, the 5th seed, 79.1% odds, and a 65-78 all-play record says the record is generous.",
-   "seed": 5
+   "blurb": "6-7, seed 9, 16.3% playoff odds. Beat The Park 108.9 to 60.38 with Matthew Golden (25.6), Jahmyr Gibbs (23.5) and Tetairoa McMillan (22.4), but the Week 12 Living Room Bowl loss, with Michael Mayer's 18.3 on the bench, still stings. Must beat Vert and get help.",
+   "seed": 9,
+   "proj14": 113.1
   },
   {
    "id": 7,
    "team": "Trust The Process",
    "owner": "John Reese",
-   "w": 5,
-   "l": 6,
-   "pf": 1215.7,
-   "pa": 1276.3,
+   "w": 6,
+   "l": 7,
+   "pf": 1460.4,
+   "pa": 1469.8,
    "streak": "L1",
    "ap": [
-    67,
-    76
+    83,
+    86
    ],
    "med": [
-    5,
-    6
+    6,
+    7
    ],
-   "xW": 5.15,
-   "luck": -0.15,
-   "last3": 93.6,
-   "hi": 133.9,
+   "xW": 6.38,
+   "luck": -0.38,
+   "last3": 105.4,
+   "hi": 148.9,
    "lo": 71.5,
-   "ros": 803,
-   "proj12": 115.3,
-   "po": 51.5,
+   "ros": 582,
+   "po": 78.4,
    "seed1": 0.0,
-   "pr": 10,
+   "pr": 9,
    "scores": [
     109.52,
     115.16,
@@ -432,124 +404,85 @@
     108,
     85.88,
     123.4,
-    71.5
+    71.5,
+    148.9,
+    95.82
    ],
-   "blurb": "71.5 against The Park. That's Trust The Process's worst score of the season, with Jaxon Smith-Njigba on bye and Bo Nix managing 11.5. Even the best possible lineup was 72.2. Fell out of the top 8 to the 9th seed at 5-6, 51.5% odds, and the Man vs The Mouse decides a lot.",
-   "seed": 9
+   "blurb": "6-7, seed 8, 78.4%. Beat Rat by 55.0 in The Man vs The Mouse, then lost to the O'Dons by 3.72 with Josh Downs (16.6) on the bench and Omarion Hampton (4.9) starting. Beat Big Dabolls and they're in.",
+   "seed": 8,
+   "proj14": 118.5
   },
   {
-   "id": 6,
-   "team": "A-Rock Balls",
-   "owner": "Alex Reese",
-   "w": 3,
-   "l": 8,
-   "pf": 1136.0,
-   "pa": 1367.7,
+   "id": 8,
+   "team": "Big Dabolls",
+   "owner": "Ben Frey",
+   "w": 8,
+   "l": 5,
+   "pf": 1417.9,
+   "pa": 1357.2,
    "streak": "W1",
    "ap": [
-    51,
-    92
+    85,
+    84
    ],
    "med": [
-    4,
+    6,
     7
    ],
-   "xW": 3.92,
-   "luck": -0.92,
-   "last3": 98.0,
-   "hi": 142.2,
-   "lo": 82.5,
-   "ros": 827,
-   "proj12": 117.3,
-   "po": 0.4,
+   "xW": 6.54,
+   "luck": 1.46,
+   "last3": 89.7,
+   "hi": 150.6,
+   "lo": 48.2,
+   "ros": 558,
+   "po": 100.0,
    "seed1": 0.0,
-   "pr": 11,
+   "pr": 10,
    "scores": [
-    121.86,
-    95.34,
-    82.54,
-    87.68,
-    104.46,
-    85.5,
-    122.48,
-    142.18,
-    93.56,
-    90.76,
-    109.66
+    139.4,
+    78.36,
+    106.88,
+    101.88,
+    150.64,
+    131.04,
+    85.66,
+    75.9,
+    134.78,
+    144.18,
+    48.24,
+    108.22,
+    112.76
    ],
-   "blurb": "Won 109.66 to 87.4 and still left 29.8 points on the bench, the worst bench job of the week: Mike Evans' 22.9 sat while the Buccaneers D/ST started and scored −1. 3-8, 0.4% playoff odds, and 1,367.7 points against, the most in the league.",
-   "seed": 13
-  },
-  {
-   "id": 11,
-   "team": "The Park",
-   "owner": "Matthew Reese",
-   "w": 3,
-   "l": 8,
-   "pf": 1076.5,
-   "pa": 1259.2,
-   "streak": "W1",
-   "ap": [
-    52,
-    91
-   ],
-   "med": [
-    3,
-    8
-   ],
-   "xW": 4.0,
-   "luck": -1.0,
-   "last3": 111.9,
-   "hi": 128.1,
-   "lo": 61.8,
-   "ros": 748,
-   "proj12": 116.7,
-   "po": 1.7,
-   "seed1": 0.0,
-   "pr": 12,
-   "scores": [
-    98.72,
-    72.72,
-    91.66,
-    61.82,
-    127.46,
-    103.9,
-    96.54,
-    87.96,
-    105.96,
-    128.12,
-    101.6
-   ],
-   "blurb": "Beat Trust The Process 101.6 to 71.5 with George Pickens (23.8) and Parker Washington (18.3), even with Brock Bowers starting at flex and scoring zero while Justice Hill dropped 17.6 on the bench. 3-8 and 1.7% odds, but the Corporate Bowl is up next.",
-   "seed": 12
+   "blurb": "8-5, clinched, seed 4 and tenth in the power rankings. 85-84 all-play, +1.46 luck and 89.7 a game over the last three weeks, the worst of any playoff team. Beat Vert 112.76 to 103.7 behind Jordan Love (23.76), a week after losing the Battle For The Park to the 2-9 Stone Cold Dons.",
+   "seed": 4,
+   "proj14": 108.7
   },
   {
    "id": 2,
    "team": "Stone Cold Dons",
    "owner": "Danny Stevens",
-   "w": 2,
-   "l": 9,
-   "pf": 1189.5,
-   "pa": 1364.8,
+   "w": 3,
+   "l": 10,
+   "pf": 1410.5,
+   "pa": 1604.3,
    "streak": "L1",
    "ap": [
-    69,
-    74
+    79,
+    90
    ],
    "med": [
-    5,
-    6
+    6,
+    7
    ],
-   "xW": 5.31,
-   "luck": -3.31,
-   "last3": 118.3,
+   "xW": 6.08,
+   "luck": -3.08,
+   "last3": 102.8,
    "hi": 138.2,
    "lo": 73.5,
-   "ros": 646,
-   "proj12": 101.6,
+   "ros": 510,
    "po": 0.0,
    "seed1": 0.0,
-   "pr": 13,
+   "pr": 11,
    "scores": [
     79.4,
     138.16,
@@ -561,38 +494,40 @@
     73.5,
     130,
     137.42,
-    87.4
+    87.4,
+    132.84,
+    88.22
    ],
-   "blurb": "Dak Prescott scored 35.9, the best individual score of the week, and the team still lost 109.66 to 87.4. Antonio Williams scored 21.2 on the bench. 2-9 on a 69-74 all-play record, luck of −3.31 wins, the worst in the league, and 0.0% playoff odds.",
-   "seed": 14
+   "blurb": "3-10 and eliminated, with the worst luck in the league (−3.08). Did beat Big Dabolls 132.84 to 108.22 to tie The Battle For The Park 3-3. Scored 88.22 against Jalen rams me in Week 13. Spoiler duty against the O'Dons' nine-game streak in Week 14.",
+   "seed": 12,
+   "proj14": 87.9
   },
   {
    "id": 5,
    "team": "Jalen rams me",
    "owner": "Brighton Caushaj",
-   "w": 5,
-   "l": 6,
-   "pf": 1040.5,
-   "pa": 1160.9,
+   "w": 6,
+   "l": 7,
+   "pf": 1226.5,
+   "pa": 1386.4,
    "streak": "W1",
    "ap": [
-    47,
-    96
+    60,
+    109
    ],
    "med": [
-    2,
-    9
+    3,
+    10
    ],
-   "xW": 3.62,
+   "xW": 4.62,
    "luck": 1.38,
-   "last3": 82.7,
-   "hi": 126.3,
+   "last3": 95.0,
+   "hi": 131.3,
    "lo": 51.8,
-   "ros": 682,
-   "proj12": 92.8,
-   "po": 21.9,
+   "ros": 499,
+   "po": 18.5,
    "seed1": 0.0,
-   "pr": 14,
+   "pr": 12,
    "scores": [
     51.84,
     124.32,
@@ -604,147 +539,240 @@
     115.3,
     62.92,
     85.96,
-    99.12
+    99.12,
+    54.7,
+    131.3
    ],
-   "blurb": "The worst points total in the league (1,040.5) and the worst all-play record (47-96), and somehow 5-6 after beating The Overload 99.12 to 87.86. Cam Ward (22.22) and Ladd McConkey (20.7) carried it. 11th seed, 21.9% odds. Luckiest bad team in America.",
-   "seed": 11
+   "blurb": "6-7, seed 10, 18.5%. Week 12: 54.7, the fifth-lowest score ever, with Cam Ward's 24.42 on the bench. Week 13: the week-high 131.3. A 60-109 all-play record is the worst of any team still alive. Beat Goobz and pray.",
+   "seed": 10,
+   "proj14": 102.7
+  },
+  {
+   "id": 6,
+   "team": "A-Rock Balls",
+   "owner": "Alex Reese",
+   "w": 3,
+   "l": 10,
+   "pf": 1279.0,
+   "pa": 1615.3,
+   "streak": "L2",
+   "ap": [
+    53,
+    116
+   ],
+   "med": [
+    4,
+    9
+   ],
+   "xW": 4.08,
+   "luck": -1.08,
+   "last3": 84.2,
+   "hi": 142.2,
+   "lo": 70.3,
+   "ros": 578,
+   "po": 0.0,
+   "seed1": 0.0,
+   "pr": 13,
+   "scores": [
+    121.86,
+    95.34,
+    82.54,
+    87.68,
+    104.46,
+    85.5,
+    122.48,
+    142.18,
+    93.56,
+    90.76,
+    109.66,
+    70.3,
+    72.7
+   ],
+   "blurb": "3-10, eliminated, two straight losses. 70.3 and 72.7 the last two weeks, with 31.8 left on the bench in Week 12, the biggest bench crime of that week. 53-116 all-play, worst in the league. Gets the DBC's in Week 14 and can blow up the No. 1 seed race.",
+   "seed": 14,
+   "proj14": 114.9
+  },
+  {
+   "id": 11,
+   "team": "The Park",
+   "owner": "Matthew Reese",
+   "w": 3,
+   "l": 10,
+   "pf": 1217.3,
+   "pa": 1516.5,
+   "streak": "L2",
+   "ap": [
+    54,
+    115
+   ],
+   "med": [
+    3,
+    10
+   ],
+   "xW": 4.15,
+   "luck": -1.15,
+   "last3": 80.8,
+   "hi": 128.1,
+   "lo": 60.4,
+   "ros": 539,
+   "po": 0.0,
+   "seed1": 0.0,
+   "pr": 14,
+   "scores": [
+    98.72,
+    72.72,
+    91.66,
+    61.82,
+    127.46,
+    103.9,
+    96.54,
+    87.96,
+    105.96,
+    128.12,
+    101.6,
+    80.44,
+    60.38
+   ],
+   "blurb": "3-10, eliminated, and the Week 13 low at 60.38. Started Sam Darnold (6.28) and benched Kirk Cousins (21.68). 54-115 all-play. Gets clinched Rat in Week 14.",
+   "seed": 13,
+   "proj14": 104.6
   }
  ],
  "week7": [
   [
-   "Elijah Dembe",
-   119.1,
-   "Ben Frey",
-   48.24
-  ],
-  [
-   "Samuel Vert",
-   126.46,
-   "lukas bosefski",
-   67.08
-  ],
-  [
+   "John Francis",
+   108.9,
    "Matthew Reese",
-   101.6,
-   "John Reese",
-   71.5
+   60.38
   ],
   [
-   "Zach O'Donoghue",
-   153.7,
-   "Holden Wright",
-   127.34
+   "Elijah Dembe",
+   126.62,
+   "Trevor Illson",
+   119.68
   ],
   [
-   "Alex Reese",
-   109.66,
-   "Danny Stevens",
-   87.4
+   "Ben Frey",
+   112.76,
+   "Samuel Vert",
+   103.7
   ],
   [
    "Christopher Bosefski",
-   129.66,
-   "John Francis",
-   117.76
+   114.02,
+   "Alex Reese",
+   72.7
+  ],
+  [
+   "Zach O'Donoghue",
+   99.54,
+   "John Reese",
+   95.82
   ],
   [
    "Brighton Caushaj",
-   99.12,
-   "Trevor Illson",
-   87.86
+   131.3,
+   "Danny Stevens",
+   88.22
+  ],
+  [
+   "Holden Wright",
+   121.56,
+   "lukas bosefski",
+   74.22
   ]
  ],
  "previews": [
   {
-   "h": "Zach O'Donoghue",
-   "a": "John Francis",
-   "hp": 137.6,
-   "ap": 112.4,
-   "hw": 77,
-   "htop": "Joe Burrow 24.8 · Bucky Irving 21.0",
-   "atop": "Jahmyr Gibbs 25.6 · Matthew Golden 16.7",
-   "take": "The Living Room Bowl. Zach leads the series 2-1, and John Francis won the Week 4 meeting by 2.74. The O'Dons project 137.6 to 112.4, a 25.2-point spread, 77% Zach. Joe Burrow (24.8) and Bucky Irving (21.0) lead the O'Dons, and Jahmyr Gibbs (25.6) has to go nuclear for The anomaly's, who are 5-6, have lost three straight and need this badly.",
-   "hteam": "Fighting O'Dons",
-   "ateam": "The anomaly’s",
-   "spread": 25.2
+   "h": "Matthew Reese",
+   "a": "Elijah Dembe",
+   "hp": 104.6,
+   "ap": 122,
+   "hw": 31,
+   "htop": "Kirk Cousins 15.9 · Brock Bowers 15.7",
+   "atop": "Kenneth Walker III 22.0 · Brock Purdy 20.0",
+   "take": "Rat have clinched; The Park have been eliminated. Rat project 122.0 to 104.6, a 17.4-point spread, 69% Rat, with Kenneth Walker III (22.0) and Brock Purdy (20.0) leading the way. Rat are playing for seeding. Matthew Reese is playing for pride after scoring 60.38 with Kirk Cousins on the bench. Start the right quarterback this time.",
+   "hteam": "The Park",
+   "ateam": "Rat",
+   "spread": -17.4
   },
   {
-   "h": "Ben Frey",
-   "a": "Danny Stevens",
-   "hp": 125.5,
-   "ap": 101.6,
-   "hw": 76,
-   "htop": "Trevor Lawrence 23.3 · Cam Skattebo 17.4",
-   "atop": "Dak Prescott 19.5 · Derrick Henry 14.5",
-   "take": "The Battle For The Park. Ben leads 3-2 and won Week 4, 101.88 to 92.30. Big Dabolls are coming off the lowest score in league history (48.24) and still project 125.5 to 101.6, 76% Ben. Trevor Lawrence (23.3) and Cam Skattebo (17.4) for Ben, Dak Prescott (19.5) for Danny. Danny's playoff odds are 0.0%, so a rivalry upset is the whole season now.",
-   "hteam": "Big Dabolls",
-   "ateam": "Stone Cold Dons",
-   "spread": 23.9
+   "h": "John Reese",
+   "a": "Ben Frey",
+   "hp": 118.5,
+   "ap": 108.7,
+   "hw": 61,
+   "htop": "Jaxon Smith-Njigba 21.9 · Bo Nix 16.9",
+   "atop": "Jonathan Taylor 17.1 · Jordan Love 15.7",
+   "take": "Win and in for Trust The Process. They project 118.5 to 108.7, a 9.8-point edge and 61% odds, with Jaxon Smith-Njigba (21.9) and Bo Nix (16.9) leading. Big Dabolls have clinched and are playing for seeding behind Jonathan Taylor (17.1) and Jordan Love (15.7). John Reese: put Josh Downs in the lineup.",
+   "hteam": "Trust The Process",
+   "ateam": "Big Dabolls",
+   "spread": 9.8
   },
   {
    "h": "lukas bosefski",
-   "a": "Brighton Caushaj",
-   "hp": 109.5,
-   "ap": 92.8,
-   "hw": 69,
-   "htop": "Bhayshul Tuten 18.6 · Jared Goff 16.9",
-   "atop": "Matthew Stafford 15.3 · Jameson Williams 12.3",
-   "take": "The Keyboard Bowl. lukas leads 2-1, including a 3.24-point win in the 2025 semis. The DBC's project 109.5 to 92.8, 69% lukas, but they just scored 67.08 and are carrying Puka Nacua and Davante Adams on IR. Bhayshul Tuten (18.6, questionable) leads the DBC's, Matthew Stafford (15.3) leads Jalen rams me. Brighton is 5-6 and needs it more.",
+   "a": "Alex Reese",
+   "hp": 94.4,
+   "ap": 114.9,
+   "hw": 28,
+   "htop": "Jared Goff 20.7 · Bhayshul Tuten 13.4",
+   "atop": "Jayden Daniels 17.8 · Tony Pollard 17.0",
+   "take": "The No. 1 seed is on the line, and ESPN hates the DBC's chances. A-Rock Balls, 3-10 and eliminated, project 114.9 to 94.4, a 20.5-point spread against the top seed, 72% A-Rock. Trey McBride and Ameer Abdullah are projected under a point right now, leaving Jared Goff (20.7) and Bhayshul Tuten (13.4) to carry it. Win and lukas keeps the No. 1 seed. Lose and the O'Dons can take it.",
    "hteam": "The DBC's",
-   "ateam": "Jalen rams me",
-   "spread": 16.7
-  },
-  {
-   "h": "Alex Reese",
-   "a": "Samuel Vert",
-   "hp": 117.3,
-   "ap": 142.3,
-   "hw": 23,
-   "htop": "Jayden Daniels 22.5 · Ashton Jeanty 15.3",
-   "atop": "Ja'Marr Chase 25.9 · Patrick Mahomes 18.5",
-   "take": "The Cardio Bowl. Vert lead the series 4-2 and won Week 4 by 73.9. Vert project 142.3, the best on the board, to 117.3, 77% Vert. Ja'Marr Chase (25.9) and Patrick Mahomes (18.5) against Jayden Daniels (22.5) and Ashton Jeanty (15.3). Alex is 3-8 and playing for pride. Vert are playing for a bye.",
-   "hteam": "A-Rock Balls",
-   "ateam": "Vert",
-   "spread": 25.0
-  },
-  {
-   "h": "Matthew Reese",
-   "a": "Holden Wright",
-   "hp": 116.7,
-   "ap": 111.8,
-   "hw": 56,
-   "htop": "Parker Washington 17.7 · Kirk Cousins 17.4",
-   "atop": "Tee Higgins 17.2 · Justin Herbert 16.2",
-   "take": "The Corporate Bowl. Matthew leads 5-2, Holden won Week 4 82.46 to 61.82 in one of the ugliest games ever played here. The Park project 116.7 to 111.8, 56% Matthew, with Parker Washington (17.7) and Kirk Cousins (17.4) on top. Justin Herbert (16.2) is questionable for LSD and Tee Higgins (17.2) leads them. Holden is the 5th seed and can't afford to drop this.",
-   "hteam": "The Park",
-   "ateam": "Aaron Rodgers LSD",
-   "spread": 4.9
-  },
-  {
-   "h": "Elijah Dembe",
-   "a": "John Reese",
-   "hp": 118.6,
-   "ap": 115.3,
-   "hw": 54,
-   "htop": "Kenneth Walker III 22.0 · Brock Purdy 18.8",
-   "atop": "Jaxon Smith-Njigba 21.6 · Chase Brown 16.7",
-   "take": "The Man vs The Mouse, and the game of the week. John leads the series 5-2 with a 2024 championship win on the résumé, but Elijah took Week 4, 144.12 to 120.82. Rat project 118.6 to 115.3, 54% Elijah. Kenneth Walker III (22.0, questionable) and Brock Purdy (18.8) for Rat, Jaxon Smith-Njigba (21.6) back from bye with Chase Brown (16.7) for Trust The Process. Rat are the 6th seed, TTP the 9th. Loser has a very bad week.",
-   "hteam": "Rat",
-   "ateam": "Trust The Process",
-   "spread": 3.3
+   "ateam": "A-Rock Balls",
+   "spread": -20.5
   },
   {
    "h": "Christopher Bosefski",
-   "a": "Trevor Illson",
-   "hp": 132.8,
-   "ap": 117,
-   "hw": 68,
-   "htop": "C.J. Stroud 21.4 · Justin Jefferson 20.1",
-   "atop": "Josh Allen 18.7 · Christian McCaffrey 18.1",
-   "take": "The Uck Bowl, and it's basically a play-in game. Bosefski leads the league's most-played rivalry 6-4 and has won three straight. Goobz (8th seed) project 132.8 to 117.0 for The Overload (7th seed), 68% Goobz. C.J. Stroud (21.4) and Justin Jefferson (20.1) against Josh Allen (18.7) and Christian McCaffrey (18.1). Both teams are 5-6. Winner sleeps in the top 8.",
+   "a": "Brighton Caushaj",
+   "hp": 126,
+   "ap": 102.7,
+   "hw": 75,
+   "htop": "Justin Jefferson 19.8 · C.J. Stroud 18.8",
+   "atop": "Cam Ward 16.4 · Josh Jacobs 15.6",
+   "take": "Game of the week. Goobz win and they're in. Jalen lose and they're out. Goobz project 126.0 to 102.7, a 23.3-point spread, 75% Goobz: Justin Jefferson (19.8) and C.J. Stroud (18.8) against Cam Ward (16.4) and Josh Jacobs (15.6). Brighton needs another 131.3 and some help elsewhere.",
    "hteam": "Team Goobz",
+   "ateam": "Jalen rams me",
+   "spread": 23.3
+  },
+  {
+   "h": "Samuel Vert",
+   "a": "John Francis",
+   "hp": 121.5,
+   "ap": 113.1,
+   "hw": 59,
+   "htop": "Ja'Marr Chase 20.4 · Amon-Ra St. Brown 20.2",
+   "atop": "Jahmyr Gibbs 29.9 · Bryce Young 17.7",
+   "take": "The anomaly’s need this one and help. Vert project 121.5 to 113.1, 59% Vert, behind Ja'Marr Chase (20.4) and Amon-Ra St. Brown (20.2). Jahmyr Gibbs projects 29.9, the most of any rostered player this week, and John Francis needs every point of it. Vert's No. 1 seed hopes are down to 1.1%.",
+   "hteam": "Vert",
+   "ateam": "The anomaly’s",
+   "spread": 8.4
+  },
+  {
+   "h": "Holden Wright",
+   "a": "Trevor Illson",
+   "hp": 116.9,
+   "ap": 119.7,
+   "hw": 47,
+   "htop": "Caleb Williams 18.8 · DeVonta Smith 17.9",
+   "atop": "Chuba Hubbard 22.5 · Josh Allen 19.3",
+   "take": "LSD have clinched; The Overload are eliminated. The Overload project 119.7 to 116.9, 53% Overload: Chuba Hubbard (22.5) and Josh Allen (19.3) against Caleb Williams (18.8) and DeVonta Smith (17.9). LSD climb to the No. 4 seed with a win and a Big Dabolls loss. Trevor is playing for revenge on the whole concept of kickers.",
+   "hteam": "Aaron Rodgers LSD",
    "ateam": "The Overload",
-   "spread": 15.8
+   "spread": -2.8
+  },
+  {
+   "h": "Danny Stevens",
+   "a": "Zach O'Donoghue",
+   "hp": 87.9,
+   "ap": 116,
+   "hw": 21,
+   "htop": "Blake Corum 17.2 · Derrick Henry 16.6",
+   "atop": "Bucky Irving 20.2 · Joe Burrow 18.6",
+   "take": "Ten in a row would be a league record. The O'Dons project 116.0 to 87.9, 79% O'Dons, with Bucky Irving (20.2) and Joe Burrow (18.6) leading. The 3-10 Stone Cold Dons already ruined Big Dabolls' Week 12 and would love to do it again. An O'Dons win plus a DBC's loss gives Zach the No. 1 seed.",
+   "hteam": "Stone Cold Dons",
+   "ateam": "Fighting O'Dons",
+   "spread": -28.1
   }
  ],
  "awards": [
@@ -1033,9 +1061,157 @@
     29.8,
     false
    ]
+  },
+  {
+   "week": 12,
+   "high": [
+    "Christopher Bosefski",
+    155.3
+   ],
+   "low": [
+    "Brighton Caushaj",
+    54.7
+   ],
+   "blowout": [
+    "lukas bosefski",
+    "Brighton Caushaj",
+    82.62
+   ],
+   "closest": [
+    "Zach O'Donoghue",
+    "John Francis",
+    4.58
+   ],
+   "blunder": [
+    "Alex Reese",
+    31.8,
+    false
+   ]
+  },
+  {
+   "week": 13,
+   "high": [
+    "Brighton Caushaj",
+    131.3
+   ],
+   "low": [
+    "Matthew Reese",
+    60.4
+   ],
+   "blowout": [
+    "John Francis",
+    "Matthew Reese",
+    48.52
+   ],
+   "closest": [
+    "Zach O'Donoghue",
+    "John Reese",
+    3.72
+   ],
+   "blunder": [
+    "Christopher Bosefski",
+    33.4,
+    false
+   ]
   }
  ],
  "headlines": [
+  {
+   "id": "w13-bubble-20261208",
+   "week": 14,
+   "tag": "PLAYOFF PICTURE",
+   "hot": true,
+   "posted": "2026-12-08T10:21:00-05:00",
+   "title": "Win and in: Goobz and Trust The Process control the last two doors",
+   "dek": "Six teams have clinched, four are dead, and Week 14 settles seeds 7 and 8 between four teams separated by one game.",
+   "body": [
+    "Here's the board after Week 13. The DBC's (10-3), Fighting O'Dons (10-3), Vert (9-4), Big Dabolls (8-5), Aaron Rodgers LSD (8-5) and Rat (7-6) are in. Rat locked it up by beating The Overload. The Overload, Stone Cold Dons, The Park and A-Rock Balls are done.",
+    "That leaves Team Goobz (7-6, seed 7), Trust The Process (6-7, seed 8), The anomaly’s (6-7, seed 9) and Jalen rams me (6-7, seed 10) fighting for two spots. Goobz play Jalen head-to-head: Goobz win and they're in, Jalen lose and they're out. Trust The Process are in with a win over Big Dabolls. The anomaly’s have to beat Vert AND get help, and so does Jalen. Our 20,000 simulations: Goobz 86.7%, Trust The Process 78.4%, Jalen 18.5%, The anomaly’s 16.3%.",
+    "Goobz and Trust The Process even survive a loss in some scenarios, because of the head-to-head wins they banked earlier. The anomaly’s and Jalen get no mulligan. Lose and the season is over. Win your damn game."
+   ]
+  },
+  {
+   "id": "w13-recap-20261208",
+   "week": 13,
+   "tag": "WEEK 13",
+   "hot": true,
+   "posted": "2026-12-08T10:20:00-05:00",
+   "title": "NINE. The O'Dons tie the league's longest win streak by 3.72 points",
+   "dek": "Zach O'Donoghue beat Trust The Process 99.54 to 95.82 for his ninth straight win, matching Brighton Caushaj's 2025 run, while John Reese had Josh Downs on the bench.",
+   "body": [
+    "The Fighting O'Dons haven't lost since Week 4. Nine straight wins, Week 5 through Week 13, ties Brighton Caushaj's league record from 2025. It wasn't pretty: 99.54 points, 1.9 from Chris Olave, and Saquon Barkley (23.8), CeeDee Lamb (20.9) and Bucky Irving (20.8) dragging it over the line.",
+    "Trust The Process lost by 3.72, and here's the crime scene. Omarion Hampton started and scored 4.9. Josh Downs sat on the bench and scored 16.6. That one swap is an 11.7-point swing, and John Reese's best possible lineup was 111.52. That's a win thrown in the trash in a playoff race that's going to be decided by one game.",
+    "Zach is 10-3 with a league-best 1,672.8 points and a 116-53 all-play record, and he's 64.6% to grab the No. 1 seed. The streak record is shared for now. The 3-10 Stone Cold Dons are all that stands between him and ten in a row."
+   ]
+  },
+  {
+   "id": "bench-crime-20261208",
+   "week": 13,
+   "tag": "BENCH CRIME",
+   "hot": true,
+   "posted": "2026-12-08T10:19:00-05:00",
+   "title": "The Overload eliminated by their own bench; Vert sat 29.9 from Rome Odunze",
+   "dek": "Trevor Illson's best lineup beats Rat. Samuel Vert's beats Big Dabolls by 23.84. Three teams lost Week 13 games their rosters had already won.",
+   "body": [
+    "The Overload lost to Rat 126.62 to 119.68 and fell to 5-8, which ended their season. On the bench: kicker Chad Ryland with 16 points, while Chase McLaughlin started and kicked 10. Also on the bench: Marvin Harrison Jr. with 8.8, while Makai Lemon started at flex and scored 5.1. Optimal lineup: 129.38. Rat scored 126.62. Trevor Illson got eliminated by a kicker decision. A KICKER DECISION.",
+    "Vert's version was worse. Rome Odunze scored 29.9 on the bench. RJ Harvey scored 17.6 on the bench. Kyren Williams started and scored 2.5, and Cam Little kicked 3. Vert lost to Big Dabolls 112.76 to 103.7 with 32.9 points rotting on the pine. Instead of 10-3 and tied at the top, Vert are 9-4 with 1.1% No. 1 seed odds. Trust The Process (Josh Downs, 16.6 on the bench) was the third team to lose a game its best lineup would have won.",
+    "The week's biggest bench crime actually belongs to Team Goobz, who left 33.4 on the bench (Tyler Allgeier scored 21.8 there while D'Andre Swift posted 3.5) and still beat A-Rock Balls 114.02 to 72.7. Justin Jefferson's 40.9 covers a lot of sins."
+   ]
+  },
+  {
+   "id": "top-seed-20261208",
+   "week": 13,
+   "tag": "NO. 1 SEED",
+   "hot": false,
+   "posted": "2026-12-08T10:18:00-05:00",
+   "title": "LSD hold the DBC's to 74.22; the No. 1 seed comes down to a tiebreaker",
+   "dek": "lukas bosefski is 10-3 and owns the head-to-head over Zach. ESPN also has his team as a 20.5-point underdog to a 3-10 team.",
+   "body": [
+    "Aaron Rodgers LSD beat the DBC's 121.56 to 74.22 behind Caleb Williams (21.16) and Khalil Shakir (20). The DBC's got 2 from Jalen Coker and zero from the Commanders D/ST, a week after those two combined for 48.2.",
+    "The DBC's are still the No. 1 seed at 10-3 because they beat the O'Dons 104.2 to 74.82 in Week 3, and the league breaks ties by head-to-head. But they've averaged 92.9 over the last three weeks, ahead of only Big Dabolls (89.7) among the six clinched teams, and ESPN projects them for 94.4 against A-Rock Balls (114.9). Win and lukas keeps the top seed. Lose while the O'Dons beat the Stone Cold Dons, and it's Zach's. Odds: O'Dons 64.6%, DBC's 34.3%, Vert 1.1%.",
+    "LSD, meanwhile, have won two straight, average 132.4 over the last three weeks and sit fourth in the power rankings. Nobody wants to see them in the quarterfinals."
+   ]
+  },
+  {
+   "id": "w12-recap-20261208",
+   "week": 12,
+   "tag": "RIVALRY WEEK",
+   "hot": false,
+   "posted": "2026-12-08T10:17:00-05:00",
+   "title": "Rivalry Week in review: John takes The Man vs The Mouse, Battle For The Park is dead even",
+   "dek": "All seven rivalry games went final in Week 12. Rhamondre Stevenson's 42 buried Rat, Danny Stevens evened his series with Ben Frey, and Goobz hung the week-high 155.34.",
+   "body": [
+    "Trust The Process beat Rat 148.9 to 93.9 behind 42 from Rhamondre Stevenson, and John Reese now leads The Man vs The Mouse 6-2. The Stone Cold Dons beat Big Dabolls 132.84 to 108.22 (Blake Corum 28.5, Dak Prescott 25.54), which ties The Battle For The Park 3-3, with the two sides separated by 2.0 points over six games. Holden Wright beat The Park 148.4 to 80.44 on 43 from DeVonta Smith in the Corporate Bowl, though Matthew Reese still leads that series 5-3.",
+    "Team Goobz dropped the week-high 155.34 on The Overload in the Uck Bowl (D'Andre Swift 29.2, Bijan Robinson 26.3), wasting Chuba Hubbard's 44. Vert beat A-Rock Balls 133.56 to 70.3 in the Cardio Bowl, and Alex Reese's best lineup would have been 102.1, with T.J. Hockenson's 18.3 on the bench. That 31.8 was the biggest bench crime of the week.",
+    "The O'Dons took the Living Room Bowl 137.04 to 132.46. John Francis wasted 48.2 from Jahmyr Gibbs by benching Michael Mayer (18.3) and starting Matthew Golden (4.9). His best lineup, 145.86, wins that game. The Keyboard Bowl went to lukas bosefski, and that one made the record book."
+   ]
+  },
+  {
+   "id": "record-book-20261208",
+   "week": 12,
+   "tag": "RECORD BOOK",
+   "hot": false,
+   "posted": "2026-12-08T10:16:00-05:00",
+   "title": "Jalen rams me score 54.7 with 24.42 of Cam Ward on the bench",
+   "dek": "Brighton Caushaj's Week 12 total is the fifth-lowest in league history, and the DBC's 82.62-point win is the fourth-biggest blowout ever. Then he posted the Week 13 high.",
+   "body": [
+    "Week 12, the Keyboard Bowl: lukas bosefski's DBC's 137.32, Jalen rams me 54.7. Brighton started Matthew Stafford, who scored 3.6, and benched Cam Ward, who scored 24.42. Darren Waller added 2.4 and the Packers D/ST 2. The 54.7 is the fifth-lowest score the league has ever seen, and the 82.62-point margin is the fourth-biggest blowout in the record book.",
+    "It's Brighton's second entry on the all-time low list this season, after the 51.84 in Week 1. The bounce-back: in Week 13 Ward started and scored 26.1, Zach Charbonnet added 26.5, and Jalen rams me posted the week-high 131.3 over the Stone Cold Dons. At 6-7, Brighton is alive at 18.5% and plays Team Goobz with the season on the line."
+   ]
+  },
+  {
+   "id": "trade-desk-20261208",
+   "week": 13,
+   "tag": "TRADE DESK",
+   "hot": false,
+   "posted": "2026-12-08T10:15:00-05:00",
+   "title": "Trade re-grades: the Bo Nix deal drops from A+ to D+",
+   "dek": "With 13 weeks of actual points in, the Trade Desk re-graded all 63 trades. Aaron Rodgers LSD lead the ledger at +164.8.",
+   "body": [
+    "No new trades this week; the last one was the Davante Adams and David Montgomery for Jaylen Warren deal on Nov. 24. But real points keep replacing projections, and some grades just got torched. Trust The Process's Week 9 pickup of Bo Nix for Khalil Shakir graded out A+ at +73.5. Nix has since scored 15.68, 11.5, 1.46 and 22.42 around a bye, and the deal now sits at −12.2, a D+. Shakir scored 20 for LSD in Week 13.",
+    "LSD's five trades are worth +164.8 to their lineup and an A- overall. The anomaly’s jump to second at +120.0, led by the Jahmyr Gibbs trade (+55.4, A+) and the Week 5 Blake Corum, Brian Thomas Jr. and Malik Washington haul (+79.2, A+). At the bottom: The Overload, two trades, two F's, −150.9, and the Stone Cold Dons at −144.3 over 16 deals."
+   ]
+  },
   {
    "id": "beat-20261205-pm",
    "week": 13,
@@ -1061,29 +1237,16 @@
     "Devin Singletary, at 5.6 a game, currently holds an RB slot. The 7-5 Dabolls have lost two straight, one of them the 48.24 now in the record book, and draw 9-3 Vert next."
    ],
    "posted": "2026-12-03T15:36:44-05:00"
-  },
-  {
-   "id": "beat-20261202-am",
-   "week": 13,
-   "tag": "THROWBACK",
-   "hot": false,
-   "title": "Dec. 15, 2024: The 6-8 eighth seed drops 170.7 on the No. 1 seed",
-   "dek": "Matthew Reese's The Park beat 10-4 Jalen rams me 170.70 to 102.74 in the 2024 quarterfinals, with 41.06 points of Jared Goff on the bench.",
-   "body": [
-    "The Park backed into the 2024 playoffs as the No. 8 seed at 6-8, with 1,544.02 points, the fewest of the eight playoff teams. Then Davante Adams put up 42.8, Lamar Jackson 36.1, Jahmyr Gibbs 28.4 and Jerry Jeudy 21.8, and Brighton Caushaj's top-seeded team lost by 67.96. The backup quarterback, Jared Goff, scored 41.06 on the bench. Brighton, for his part, started Gus Edwards (2.3) over Ameer Abdullah (19.6) and Jerome Ford (18.4).",
-    "Rat ended the run in the semifinal, 132.54 to 121.38. Matthew then took third place by beating Vert 82.32 to 82.18, a 0.14-point win with Gibbs (26.3) and Jeudy (21.4) both on his bench. That was two years ago. Today The Park are 3-9 and mathematically out, because this year 6-8 wasn't going to be available either."
-   ],
-   "posted": "2026-12-02T16:51:56-05:00"
   }
  ],
  "storylines": [
   {
    "title": "Luck report",
-   "body": "Unluckiest: Danny Stevens (−3.31 wins), Trevor Illson (−1.85), Matthew Reese (−1.00) and Alex Reese (−0.92). Luckiest: lukas bosefski (+2.46), Ben Frey and Brighton Caushaj (+1.38 each) and Samuel Vert (+1.31). Brighton is 5-6 on a 47-96 all-play record."
+   "body": "Luckiest: lukas bosefski (+2.54 wins), Ben Frey (+1.46), Brighton Caushaj (+1.38) and Holden Wright (+1.31). Unluckiest: Danny Stevens (−3.08), Trevor Illson (−3.00), Matthew Reese (−1.15) and Alex Reese (−1.08). Trevor's Overload have the second-best all-play record in the league, 104-65, and they're 5-8 and eliminated."
   },
   {
    "title": "The trade market",
-   "body": "63 trades so far, three of them since last Tuesday. Brighton Caushaj has made 27 and his lineup is 154.1 points worse for it. Trust The Process leads the re-graded ledger at +175.5 on 10 deals, mostly on the Bo Nix pickup (+73.5, an A+). The Overload sit at the bottom: two deals, both F's, −181.4."
+   "body": "63 trades, none since Nov. 24. Brighton Caushaj has made 27 of them and his lineup is 77.4 points worse for it. Aaron Rodgers LSD lead the re-graded ledger at +164.8 on five deals; The Overload sit last at −150.9 on two."
   }
  ],
  "trades": [
@@ -1096,15 +1259,15 @@
      "team": "The DBC's",
      "got": "Davante Adams (WR), David Montgomery (RB)",
      "gave": "Jaylen Warren (RB)",
-     "net": -1.2,
-     "grade": "C+"
+     "net": -10.9,
+     "grade": "C-"
     },
     {
      "team": "Team Goobz",
      "got": "Jaylen Warren (RB)",
      "gave": "Davante Adams (WR), David Montgomery (RB)",
-     "net": 12.2,
-     "grade": "B+"
+     "net": 9.8,
+     "grade": "B"
     }
    ]
   },
@@ -1117,15 +1280,15 @@
      "team": "Fighting O'Dons",
      "got": "Chris Olave (WR)",
      "gave": "DJ Moore (WR), Terrance Ferguson (TE), Chig Okonkwo (TE)",
-     "net": 0.4,
-     "grade": "C+"
+     "net": 5.3,
+     "grade": "B-"
     },
     {
      "team": "Rat",
      "got": "DJ Moore (WR), Terrance Ferguson (TE), Chig Okonkwo (TE)",
      "gave": "Chris Olave (WR)",
-     "net": 20.6,
-     "grade": "B+"
+     "net": -0.2,
+     "grade": "C+"
     }
    ]
   },
@@ -1138,15 +1301,15 @@
      "team": "The Park",
      "got": "Kirk Cousins (QB)",
      "gave": "Rome Odunze (WR)",
-     "net": 17.2,
-     "grade": "B+"
+     "net": -32.6,
+     "grade": "D"
     },
     {
      "team": "Vert",
      "got": "Rome Odunze (WR)",
      "gave": "Kirk Cousins (QB)",
-     "net": 0.4,
-     "grade": "C+"
+     "net": 29.3,
+     "grade": "A-"
     }
    ]
   },
@@ -1159,14 +1322,14 @@
      "team": "Stone Cold Dons",
      "got": "Derrick Henry (RB), Deebo Samuel Sr. (WR), Blake Corum (RB)",
      "gave": "Matthew Golden (WR), Courtland Sutton (WR)",
-     "net": 93.1,
+     "net": 81.8,
      "grade": "A+"
     },
     {
      "team": "The anomaly’s",
      "got": "Matthew Golden (WR), Courtland Sutton (WR)",
      "gave": "Derrick Henry (RB), Deebo Samuel Sr. (WR), Blake Corum (RB)",
-     "net": -54.2,
+     "net": -79.7,
      "grade": "F"
     }
    ]
@@ -1180,15 +1343,15 @@
      "team": "Trust The Process",
      "got": "Josh Downs (WR), Omarion Hampton (RB)",
      "gave": "Jameson Williams (WR)",
-     "net": 19.3,
-     "grade": "B+"
+     "net": 25.9,
+     "grade": "A-"
     },
     {
      "team": "Jalen rams me",
      "got": "Jameson Williams (WR)",
      "gave": "Josh Downs (WR), Omarion Hampton (RB)",
-     "net": -12.1,
-     "grade": "D+"
+     "net": -26.4,
+     "grade": "D"
     }
    ]
   },
@@ -1201,14 +1364,14 @@
      "team": "Big Dabolls",
      "got": "Quinshon Judkins (RB)",
      "gave": "Jadarian Price (RB), Courtland Sutton (WR)",
-     "net": 9.9,
-     "grade": "B"
+     "net": 13.5,
+     "grade": "B+"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Jadarian Price (RB), Courtland Sutton (WR)",
      "gave": "Quinshon Judkins (RB)",
-     "net": -19.2,
+     "net": -14.2,
      "grade": "D+"
     }
    ]
@@ -1222,15 +1385,15 @@
      "team": "Jalen rams me",
      "got": "Zach Charbonnet (RB), Jordyn Tyson (WR)",
      "gave": "Breece Hall (RB)",
-     "net": 5.5,
-     "grade": "B-"
+     "net": 11.9,
+     "grade": "B"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Breece Hall (RB)",
      "gave": "Zach Charbonnet (RB), Jordyn Tyson (WR)",
-     "net": -5.7,
-     "grade": "C"
+     "net": -14.6,
+     "grade": "D+"
     }
    ]
   },
@@ -1243,15 +1406,15 @@
      "team": "Jalen rams me",
      "got": "Matthew Stafford (QB), Michael Pittman Jr. (WR)",
      "gave": "Zach Charbonnet (RB)",
-     "net": 10.6,
-     "grade": "B"
+     "net": -17.3,
+     "grade": "D+"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Zach Charbonnet (RB)",
      "gave": "Matthew Stafford (QB), Michael Pittman Jr. (WR)",
-     "net": 17.6,
-     "grade": "B+"
+     "net": 25.3,
+     "grade": "A-"
     }
    ]
   },
@@ -1264,15 +1427,15 @@
      "team": "Fighting O'Dons",
      "got": "Jordyn Tyson (WR)",
      "gave": "Antonio Williams (WR)",
-     "net": 3.1,
+     "net": 2.8,
      "grade": "B-"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Antonio Williams (WR)",
      "gave": "Jordyn Tyson (WR)",
-     "net": 8,
-     "grade": "B"
+     "net": 4.7,
+     "grade": "B-"
     }
    ]
   },
@@ -1285,15 +1448,15 @@
      "team": "Trust The Process",
      "got": "Deshaun Watson (QB)",
      "gave": "Joe Fagnano (QB)",
-     "net": 0,
-     "grade": "C+"
+     "net": 6.2,
+     "grade": "B"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Joe Fagnano (QB)",
      "gave": "Deshaun Watson (QB)",
-     "net": -5.2,
-     "grade": "C"
+     "net": -1.3,
+     "grade": "C+"
     }
    ]
   },
@@ -1306,15 +1469,15 @@
      "team": "Jalen rams me",
      "got": "Breece Hall (RB), Ladd McConkey (WR)",
      "gave": "Garrett Wilson (WR), Carnell Tate (WR)",
-     "net": 3.2,
-     "grade": "B-"
+     "net": -15.1,
+     "grade": "D+"
     },
     {
      "team": "Rat",
      "got": "Garrett Wilson (WR), Carnell Tate (WR)",
      "gave": "Breece Hall (RB), Ladd McConkey (WR)",
-     "net": -15.4,
-     "grade": "D+"
+     "net": 6.3,
+     "grade": "B"
     }
    ]
   },
@@ -1327,14 +1490,14 @@
      "team": "Jalen rams me",
      "got": "Garrett Wilson (WR), Malik Washington (WR)",
      "gave": "Braelon Allen (RB), Jaylen Waddle (WR)",
-     "net": 19.5,
+     "net": 12,
      "grade": "B+"
     },
     {
      "team": "The anomaly’s",
      "got": "Braelon Allen (RB), Jaylen Waddle (WR)",
      "gave": "Garrett Wilson (WR), Malik Washington (WR)",
-     "net": -4.5,
+     "net": -5.6,
      "grade": "C"
     }
    ]
@@ -1348,14 +1511,14 @@
      "team": "Trust The Process",
      "got": "Bo Nix (QB)",
      "gave": "Khalil Shakir (WR)",
-     "net": 73.5,
-     "grade": "A+"
+     "net": -12.2,
+     "grade": "D+"
     },
     {
      "team": "Aaron Rodgers LSD",
      "got": "Khalil Shakir (WR)",
      "gave": "Bo Nix (QB)",
-     "net": 9.5,
+     "net": 10.9,
      "grade": "B"
     }
    ]
@@ -1369,15 +1532,15 @@
      "team": "Trust The Process",
      "got": "Eli Raridon (TE)",
      "gave": "Courtland Sutton (WR)",
-     "net": 0.6,
+     "net": 0.5,
      "grade": "C+"
     },
     {
      "team": "Big Dabolls",
      "got": "Courtland Sutton (WR)",
      "gave": "Eli Raridon (TE)",
-     "net": 15.1,
-     "grade": "B+"
+     "net": 0.3,
+     "grade": "C+"
     }
    ]
   },
@@ -1390,15 +1553,15 @@
      "team": "Jalen rams me",
      "got": "A.J. Brown (WR), Braelon Allen (RB)",
      "gave": "Luther Burden III (WR), Samaje Perine (RB)",
-     "net": -25.2,
-     "grade": "D"
+     "net": -15.1,
+     "grade": "D+"
     },
     {
      "team": "Big Dabolls",
      "got": "Luther Burden III (WR), Samaje Perine (RB)",
      "gave": "A.J. Brown (WR), Braelon Allen (RB)",
-     "net": 24.6,
-     "grade": "A-"
+     "net": 13.9,
+     "grade": "B+"
     }
    ]
   },
@@ -1411,14 +1574,14 @@
      "team": "Team Goobz",
      "got": "David Montgomery (RB)",
      "gave": "Josh Downs (WR)",
-     "net": 6.7,
-     "grade": "B"
+     "net": -4.9,
+     "grade": "C"
     },
     {
      "team": "Jalen rams me",
      "got": "Josh Downs (WR)",
      "gave": "David Montgomery (RB)",
-     "net": 9.5,
+     "net": 6.7,
      "grade": "B"
     }
    ]
@@ -1432,14 +1595,14 @@
      "team": "The Overload",
      "got": "Wan'Dale Robinson (WR), Rachaad White (RB), Marvin Harrison Jr. (WR)",
      "gave": "Michael Wilson (WR), Jonah Coleman (RB)",
-     "net": -92,
+     "net": -72,
      "grade": "F"
     },
     {
      "team": "Aaron Rodgers LSD",
      "got": "Michael Wilson (WR), Jonah Coleman (RB)",
      "gave": "Wan'Dale Robinson (WR), Rachaad White (RB), Marvin Harrison Jr. (WR)",
-     "net": 97.2,
+     "net": 68.8,
      "grade": "A+"
     }
    ]
@@ -1453,14 +1616,14 @@
      "team": "Trust The Process",
      "got": "Malachi Fields (WR)",
      "gave": "Konata Mumpfield (WR)",
-     "net": -1.7,
-     "grade": "C+"
+     "net": 9.5,
+     "grade": "B"
     },
     {
      "team": "The DBC's",
      "got": "Konata Mumpfield (WR)",
      "gave": "Malachi Fields (WR)",
-     "net": -14.1,
+     "net": -12.1,
      "grade": "D+"
     }
    ]
@@ -1474,15 +1637,15 @@
      "team": "Stone Cold Dons",
      "got": "Keon Coleman (WR)",
      "gave": "Davante Adams (WR)",
-     "net": -14.9,
-     "grade": "D+"
+     "net": -0.9,
+     "grade": "C+"
     },
     {
      "team": "Team Goobz",
      "got": "Davante Adams (WR)",
      "gave": "Keon Coleman (WR)",
-     "net": 7.1,
-     "grade": "B"
+     "net": 0.1,
+     "grade": "C+"
     }
    ]
   },
@@ -1495,15 +1658,15 @@
      "team": "Trust The Process",
      "got": "TreVeyon Henderson (RB), Jameson Williams (WR)",
      "gave": "DJ Moore (WR)",
-     "net": 1.4,
-     "grade": "C+"
+     "net": 9.2,
+     "grade": "B"
     },
     {
      "team": "Fighting O'Dons",
      "got": "DJ Moore (WR)",
      "gave": "TreVeyon Henderson (RB), Jameson Williams (WR)",
-     "net": 4.1,
-     "grade": "B-"
+     "net": -2.3,
+     "grade": "C"
     }
    ]
   },
@@ -1516,14 +1679,14 @@
      "team": "Vert",
      "got": "Amon-Ra St. Brown (WR)",
      "gave": "Josh Jacobs (RB), Luther Burden III (WR), Carnell Tate (WR)",
-     "net": -21,
-     "grade": "D+"
+     "net": -43.3,
+     "grade": "F"
     },
     {
      "team": "Jalen rams me",
      "got": "Josh Jacobs (RB), Luther Burden III (WR), Carnell Tate (WR)",
      "gave": "Amon-Ra St. Brown (WR)",
-     "net": 35.3,
+     "net": 42.3,
      "grade": "A"
     }
    ]
@@ -1558,15 +1721,15 @@
      "team": "Jalen rams me",
      "got": "Zach Charbonnet (RB), George Holani (RB), Amon-Ra St. Brown (WR)",
      "gave": "DJ Moore (WR), Chase Brown (RB), Emeka Egbuka (WR)",
-     "net": -10.5,
-     "grade": "C-"
+     "net": 17.3,
+     "grade": "B+"
     },
     {
      "team": "Trust The Process",
      "got": "DJ Moore (WR), Chase Brown (RB), Emeka Egbuka (WR)",
      "gave": "Zach Charbonnet (RB), George Holani (RB), Amon-Ra St. Brown (WR)",
-     "net": 25.1,
-     "grade": "A-"
+     "net": -7.8,
+     "grade": "C-"
     }
    ]
   },
@@ -1579,14 +1742,14 @@
      "team": "Jalen rams me",
      "got": "Lamar Jackson (QB), DJ Moore (WR)",
      "gave": "Mike Evans (WR)",
-     "net": 8.8,
+     "net": 7.4,
      "grade": "B"
     },
     {
      "team": "A-Rock Balls",
      "got": "Mike Evans (WR)",
      "gave": "Lamar Jackson (QB), DJ Moore (WR)",
-     "net": -11.3,
+     "net": -9,
      "grade": "C-"
     }
    ]
@@ -1600,14 +1763,14 @@
      "team": "A-Rock Balls",
      "got": "DJ Moore (WR), Tony Pollard (RB)",
      "gave": "Roman Wilson (WR), Breece Hall (RB)",
-     "net": 137.5,
+     "net": 99.7,
      "grade": "A+"
     },
     {
      "team": "Rat",
      "got": "Roman Wilson (WR), Breece Hall (RB)",
      "gave": "DJ Moore (WR), Tony Pollard (RB)",
-     "net": -114.7,
+     "net": -84.1,
      "grade": "F"
     }
    ]
@@ -1621,15 +1784,15 @@
      "team": "Fighting O'Dons",
      "got": "TreVeyon Henderson (RB), Germie Bernard (WR)",
      "gave": "Keaton Mitchell (RB), Dalton Kincaid (TE)",
-     "net": 0.8,
-     "grade": "C+"
+     "net": 2.4,
+     "grade": "B-"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Keaton Mitchell (RB), Dalton Kincaid (TE)",
      "gave": "TreVeyon Henderson (RB), Germie Bernard (WR)",
-     "net": 7.9,
-     "grade": "B"
+     "net": -2.2,
+     "grade": "C"
     }
    ]
   },
@@ -1642,15 +1805,15 @@
      "team": "Jalen rams me",
      "got": "Mike Evans (WR), Kenny Gainwell (RB), Chase Brown (RB)",
      "gave": "Chris Olave (WR), Jordan Mason (RB), DJ Moore (WR)",
-     "net": -4.3,
-     "grade": "C"
+     "net": -6,
+     "grade": "C-"
     },
     {
      "team": "Rat",
      "got": "Chris Olave (WR), Jordan Mason (RB), DJ Moore (WR)",
      "gave": "Mike Evans (WR), Kenny Gainwell (RB), Chase Brown (RB)",
-     "net": -4.6,
-     "grade": "C"
+     "net": 11,
+     "grade": "B"
     }
    ]
   },
@@ -1663,15 +1826,15 @@
      "team": "Fighting O'Dons",
      "got": "Saquon Barkley (RB), Jameson Williams (WR)",
      "gave": "Jordan Mason (RB), Jaylen Waddle (WR), Omarion Hampton (RB)",
-     "net": 24.7,
+     "net": 24.4,
      "grade": "A-"
     },
     {
      "team": "Jalen rams me",
      "got": "Jordan Mason (RB), Jaylen Waddle (WR), Omarion Hampton (RB)",
      "gave": "Saquon Barkley (RB), Jameson Williams (WR)",
-     "net": -33.5,
-     "grade": "D"
+     "net": -20.4,
+     "grade": "D+"
     }
    ]
   },
@@ -1684,15 +1847,15 @@
      "team": "Fighting O'Dons",
      "got": "Matthew Stafford (QB), Dohnte Meyers (WR)",
      "gave": "Keenan Allen (WR), Justin Herbert (QB), Tyreek Hill (WR)",
-     "net": -0.8,
-     "grade": "C+"
+     "net": -24.1,
+     "grade": "D"
     },
     {
      "team": "The anomaly’s",
      "got": "Keenan Allen (WR), Justin Herbert (QB), Tyreek Hill (WR)",
      "gave": "Matthew Stafford (QB), Dohnte Meyers (WR)",
-     "net": -1.2,
-     "grade": "C+"
+     "net": 22.7,
+     "grade": "A-"
     }
    ]
   },
@@ -1705,15 +1868,15 @@
      "team": "Jalen rams me",
      "got": "Chris Olave (WR), David Montgomery (RB)",
      "gave": "Jaylen Warren (RB), Jalen Coker (WR), Brian Robinson Jr. (RB)",
-     "net": -0.6,
-     "grade": "C+"
+     "net": -12.3,
+     "grade": "D+"
     },
     {
      "team": "The DBC's",
      "got": "Jaylen Warren (RB), Jalen Coker (WR), Brian Robinson Jr. (RB)",
      "gave": "Chris Olave (WR), David Montgomery (RB)",
-     "net": 9.3,
-     "grade": "B"
+     "net": 16.9,
+     "grade": "B+"
     }
    ]
   },
@@ -1726,14 +1889,14 @@
      "team": "Stone Cold Dons",
      "got": "Davante Adams (WR), Quinshon Judkins (RB), Jordyn Tyson (WR)",
      "gave": "Khalil Shakir (WR), Amon-Ra St. Brown (WR)",
-     "net": 15.2,
-     "grade": "B+"
+     "net": -54.7,
+     "grade": "F"
     },
     {
      "team": "Trust The Process",
      "got": "Khalil Shakir (WR), Amon-Ra St. Brown (WR)",
      "gave": "Davante Adams (WR), Quinshon Judkins (RB), Jordyn Tyson (WR)",
-     "net": 62.2,
+     "net": 58.6,
      "grade": "A+"
     }
    ]
@@ -1747,15 +1910,15 @@
      "team": "The Park",
      "got": "Parker Washington (WR), Ollie Gordon II (RB)",
      "gave": "Jameson Williams (WR), Saquon Barkley (RB)",
-     "net": 27,
-     "grade": "A-"
+     "net": -0.6,
+     "grade": "C+"
     },
     {
      "team": "Jalen rams me",
      "got": "Jameson Williams (WR), Saquon Barkley (RB)",
      "gave": "Parker Washington (WR), Ollie Gordon II (RB)",
-     "net": -18,
-     "grade": "D+"
+     "net": -4.5,
+     "grade": "C"
     }
    ]
   },
@@ -1768,15 +1931,15 @@
      "team": "Rat",
      "got": "Ladd McConkey (WR)",
      "gave": "Jameson Williams (WR)",
-     "net": -23.1,
-     "grade": "D"
+     "net": -16.5,
+     "grade": "D+"
     },
     {
      "team": "The Park",
      "got": "Jameson Williams (WR)",
      "gave": "Ladd McConkey (WR)",
-     "net": 31.5,
-     "grade": "A-"
+     "net": 16.3,
+     "grade": "B+"
     }
    ]
   },
@@ -1789,15 +1952,15 @@
      "team": "The anomaly’s",
      "got": "Deebo Samuel Sr. (WR), Ja'Kobi Lane (WR)",
      "gave": "Colston Loveland (TE), Brian Thomas Jr. (WR)",
-     "net": -44.2,
-     "grade": "F"
+     "net": -3.6,
+     "grade": "C"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Colston Loveland (TE), Brian Thomas Jr. (WR)",
      "gave": "Deebo Samuel Sr. (WR), Ja'Kobi Lane (WR)",
-     "net": 20.1,
-     "grade": "B+"
+     "net": -4.4,
+     "grade": "C"
     }
    ]
   },
@@ -1810,15 +1973,15 @@
      "team": "Big Dabolls",
      "got": "Jadarian Price (RB)",
      "gave": "Michael Pittman Jr. (WR)",
-     "net": 16.6,
-     "grade": "B+"
+     "net": 5.7,
+     "grade": "B-"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Michael Pittman Jr. (WR)",
      "gave": "Jadarian Price (RB)",
-     "net": -48.7,
-     "grade": "F"
+     "net": -8.3,
+     "grade": "C-"
     }
    ]
   },
@@ -1831,15 +1994,15 @@
      "team": "Fighting O'Dons",
      "got": "Jordan Mason (RB), Deebo Samuel Sr. (WR)",
      "gave": "Travis Etienne Jr. (RB), Kenny Gainwell (RB)",
-     "net": 6.1,
-     "grade": "B"
+     "net": 12.7,
+     "grade": "B+"
     },
     {
      "team": "Rat",
      "got": "Travis Etienne Jr. (RB), Kenny Gainwell (RB)",
      "gave": "Jordan Mason (RB), Deebo Samuel Sr. (WR)",
-     "net": -10.5,
-     "grade": "C-"
+     "net": -16,
+     "grade": "D+"
     }
    ]
   },
@@ -1852,15 +2015,15 @@
      "team": "Jalen rams me",
      "got": "Tyjae Spears (RB), Jalen Coker (WR), Emeka Egbuka (WR)",
      "gave": "Makai Lemon (WR), Kyle Monangai (RB), DeVonta Smith (WR)",
-     "net": -20.7,
-     "grade": "D+"
+     "net": -41.5,
+     "grade": "F"
     },
     {
      "team": "Aaron Rodgers LSD",
      "got": "Makai Lemon (WR), Kyle Monangai (RB), DeVonta Smith (WR)",
      "gave": "Tyjae Spears (RB), Jalen Coker (WR), Emeka Egbuka (WR)",
-     "net": -30.4,
-     "grade": "D"
+     "net": 33.4,
+     "grade": "A-"
     }
    ]
   },
@@ -1873,14 +2036,14 @@
      "team": "The Overload",
      "got": "Michael Wilson (WR), Alvin Kamara (RB)",
      "gave": "Jaylen Warren (RB), Parker Washington (WR)",
-     "net": -89.4,
+     "net": -78.9,
      "grade": "F"
     },
     {
      "team": "Jalen rams me",
      "got": "Jaylen Warren (RB), Parker Washington (WR)",
      "gave": "Michael Wilson (WR), Alvin Kamara (RB)",
-     "net": 149,
+     "net": 88.5,
      "grade": "A+"
     }
    ]
@@ -1894,14 +2057,14 @@
      "team": "The anomaly’s",
      "got": "Blake Corum (RB), Brian Thomas Jr. (WR), Malik Washington (WR)",
      "gave": "TreVeyon Henderson (RB)",
-     "net": 89.8,
+     "net": 79.2,
      "grade": "A+"
     },
     {
      "team": "Stone Cold Dons",
      "got": "TreVeyon Henderson (RB)",
      "gave": "Blake Corum (RB), Brian Thomas Jr. (WR), Malik Washington (WR)",
-     "net": -89.9,
+     "net": -91.1,
      "grade": "F"
     }
    ]
@@ -1915,15 +2078,15 @@
      "team": "The anomaly’s",
      "got": "Jahmyr Gibbs (RB)",
      "gave": "Rico Dowdle (RB), George Pickens (WR), Brock Bowers (TE)",
-     "net": -2.3,
-     "grade": "C"
+     "net": 55.4,
+     "grade": "A+"
     },
     {
      "team": "The Park",
      "got": "Rico Dowdle (RB), George Pickens (WR), Brock Bowers (TE)",
      "gave": "Jahmyr Gibbs (RB)",
-     "net": 4.1,
-     "grade": "B-"
+     "net": -46,
+     "grade": "F"
     }
    ]
   },
@@ -1936,15 +2099,15 @@
      "team": "Stone Cold Dons",
      "got": "Emanuel Wilson (RB)",
      "gave": "Rico Dowdle (RB)",
-     "net": -9.1,
-     "grade": "C-"
+     "net": 3.1,
+     "grade": "B-"
     },
     {
      "team": "The anomaly’s",
      "got": "Rico Dowdle (RB)",
      "gave": "Emanuel Wilson (RB)",
-     "net": 51.5,
-     "grade": "A+"
+     "net": -5.8,
+     "grade": "C"
     }
    ]
   },
@@ -1957,14 +2120,14 @@
      "team": "Team Goobz",
      "got": "Tyler Allgeier (RB), Justin Jefferson (WR)",
      "gave": "Makai Lemon (WR), DeVonta Smith (WR), Alvin Kamara (RB)",
-     "net": 8.5,
-     "grade": "B"
+     "net": 23.9,
+     "grade": "A-"
     },
     {
      "team": "Jalen rams me",
      "got": "Makai Lemon (WR), DeVonta Smith (WR), Alvin Kamara (RB)",
      "gave": "Tyler Allgeier (RB), Justin Jefferson (WR)",
-     "net": -22.5,
+     "net": -26.6,
      "grade": "D"
     }
    ]
@@ -1978,14 +2141,14 @@
      "team": "Jalen rams me",
      "got": "Ollie Gordon II (RB)",
      "gave": "Brian Thomas Jr. (WR), Darren Waller (TE), Malik Washington (WR)",
-     "net": 26.2,
-     "grade": "A-"
+     "net": 6.7,
+     "grade": "B"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Brian Thomas Jr. (WR), Darren Waller (TE), Malik Washington (WR)",
      "gave": "Ollie Gordon II (RB)",
-     "net": -19,
+     "net": -19.1,
      "grade": "D+"
     }
    ]
@@ -1999,14 +2162,14 @@
      "team": "Jalen rams me",
      "got": "Justin Jefferson (WR), Brian Robinson Jr. (RB)",
      "gave": "Saquon Barkley (RB), Ladd McConkey (WR)",
-     "net": 10.3,
-     "grade": "B"
+     "net": 31.7,
+     "grade": "A-"
     },
     {
      "team": "The Park",
      "got": "Saquon Barkley (RB), Ladd McConkey (WR)",
      "gave": "Justin Jefferson (WR), Brian Robinson Jr. (RB)",
-     "net": -48.1,
+     "net": -39,
      "grade": "F"
     }
    ]
@@ -2020,15 +2183,15 @@
      "team": "Fighting O'Dons",
      "got": "Kenyon Sadiq (TE), Travis Etienne Jr. (RB)",
      "gave": "J.K. Dobbins (RB), Khalil Shakir (WR)",
-     "net": -7.5,
-     "grade": "C-"
+     "net": -24.4,
+     "grade": "D"
     },
     {
      "team": "Stone Cold Dons",
      "got": "J.K. Dobbins (RB), Khalil Shakir (WR)",
      "gave": "Kenyon Sadiq (TE), Travis Etienne Jr. (RB)",
-     "net": 25.6,
-     "grade": "A-"
+     "net": 18.3,
+     "grade": "B+"
     }
    ]
   },
@@ -2041,15 +2204,15 @@
      "team": "Rat",
      "got": "Quentin Johnston (WR), Kyler Murray (QB)",
      "gave": "Justin Herbert (QB), J.K. Dobbins (RB)",
-     "net": -13.8,
-     "grade": "D+"
+     "net": -6.6,
+     "grade": "C-"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Justin Herbert (QB), J.K. Dobbins (RB)",
      "gave": "Quentin Johnston (WR), Kyler Murray (QB)",
-     "net": 23.7,
-     "grade": "A-"
+     "net": 13.2,
+     "grade": "B+"
     }
    ]
   },
@@ -2062,14 +2225,14 @@
      "team": "Rat",
      "got": "Juwan Johnson (TE), Kenneth Walker III (RB)",
      "gave": "Saquon Barkley (RB), Mark Andrews (TE), DJ Moore (WR)",
-     "net": 57.6,
-     "grade": "A+"
+     "net": 41.5,
+     "grade": "A"
     },
     {
      "team": "Jalen rams me",
      "got": "Saquon Barkley (RB), Mark Andrews (TE), DJ Moore (WR)",
      "gave": "Juwan Johnson (TE), Kenneth Walker III (RB)",
-     "net": -39.7,
+     "net": -36.7,
      "grade": "F"
     }
    ]
@@ -2083,15 +2246,15 @@
      "team": "A-Rock Balls",
      "got": "Breece Hall (RB)",
      "gave": "Kyle Monangai (RB), Ladd McConkey (WR)",
-     "net": -3.5,
-     "grade": "C"
+     "net": -19.8,
+     "grade": "D+"
     },
     {
      "team": "Jalen rams me",
      "got": "Kyle Monangai (RB), Ladd McConkey (WR)",
      "gave": "Breece Hall (RB)",
-     "net": 2,
-     "grade": "B-"
+     "net": 24.3,
+     "grade": "A-"
     }
    ]
   },
@@ -2104,14 +2267,14 @@
      "team": "Stone Cold Dons",
      "got": "Jadarian Price (RB)",
      "gave": "Luther Burden III (WR), Josh Jacobs (RB)",
-     "net": -80.6,
+     "net": -61.7,
      "grade": "F"
     },
     {
      "team": "Vert",
      "got": "Luther Burden III (WR), Josh Jacobs (RB)",
      "gave": "Jadarian Price (RB)",
-     "net": 64.5,
+     "net": 66.9,
      "grade": "A+"
     }
    ]
@@ -2125,15 +2288,15 @@
      "team": "Jalen rams me",
      "got": "Mack Hollins (WR)",
      "gave": "Kyle Pitts Sr. (TE)",
-     "net": -45.8,
-     "grade": "F"
+     "net": -17.1,
+     "grade": "D+"
     },
     {
      "team": "Big Dabolls",
      "got": "Kyle Pitts Sr. (TE)",
      "gave": "Mack Hollins (WR)",
-     "net": 28,
-     "grade": "A-"
+     "net": 16.6,
+     "grade": "B+"
     }
    ]
   },
@@ -2146,14 +2309,14 @@
      "team": "Stone Cold Dons",
      "got": "Josh Jacobs (RB), Travis Etienne Jr. (RB), Blake Corum (RB)",
      "gave": "Khalil Shakir (WR), Kenny Gainwell (RB), Omarion Hampton (RB)",
-     "net": 34.5,
-     "grade": "A-"
+     "net": 68.3,
+     "grade": "A+"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Khalil Shakir (WR), Kenny Gainwell (RB), Omarion Hampton (RB)",
      "gave": "Josh Jacobs (RB), Travis Etienne Jr. (RB), Blake Corum (RB)",
-     "net": -42.3,
+     "net": -65.4,
      "grade": "F"
     }
    ]
@@ -2167,15 +2330,15 @@
      "team": "Team Goobz",
      "got": "DeVonta Smith (WR)",
      "gave": "Breece Hall (RB)",
-     "net": 2.5,
-     "grade": "B-"
+     "net": 38.3,
+     "grade": "A"
     },
     {
      "team": "Jalen rams me",
      "got": "Breece Hall (RB)",
      "gave": "DeVonta Smith (WR)",
-     "net": -12.3,
-     "grade": "D+"
+     "net": -36.7,
+     "grade": "F"
     }
    ]
   },
@@ -2188,15 +2351,15 @@
      "team": "A-Rock Balls",
      "got": "Lamar Jackson (QB)",
      "gave": "Garrett Wilson (WR)",
-     "net": -14.5,
-     "grade": "D+"
+     "net": -38.6,
+     "grade": "F"
     },
     {
      "team": "The anomaly’s",
      "got": "Garrett Wilson (WR)",
      "gave": "Lamar Jackson (QB)",
-     "net": 69.1,
-     "grade": "A+"
+     "net": 43.2,
+     "grade": "A"
     }
    ]
   },
@@ -2209,15 +2372,15 @@
      "team": "Fighting O'Dons",
      "got": "Josh Jacobs (RB), Quentin Johnston (WR), Travis Etienne Jr. (RB)",
      "gave": "Quinshon Judkins (RB), Davante Adams (WR)",
-     "net": -36,
-     "grade": "F"
+     "net": -20.4,
+     "grade": "D+"
     },
     {
      "team": "Trust The Process",
      "got": "Quinshon Judkins (RB), Davante Adams (WR)",
      "gave": "Josh Jacobs (RB), Quentin Johnston (WR), Travis Etienne Jr. (RB)",
-     "net": 23.4,
-     "grade": "A-"
+     "net": 16.6,
+     "grade": "B+"
     }
    ]
   },
@@ -2230,15 +2393,15 @@
      "team": "Trust The Process",
      "got": "Germie Bernard (WR)",
      "gave": "Kayshon Boutte (WR)",
-     "net": -28.3,
-     "grade": "D"
+     "net": 1.6,
+     "grade": "C+"
     },
     {
      "team": "The anomaly’s",
      "got": "Kayshon Boutte (WR)",
      "gave": "Germie Bernard (WR)",
-     "net": -34.1,
-     "grade": "D"
+     "net": 1.1,
+     "grade": "C+"
     }
    ]
   },
@@ -2251,15 +2414,15 @@
      "team": "Jalen rams me",
      "got": "Tyler Allgeier (RB)",
      "gave": "Germie Bernard (WR)",
-     "net": 9.1,
-     "grade": "B"
+     "net": 36.1,
+     "grade": "A"
     },
     {
      "team": "The anomaly’s",
      "got": "Germie Bernard (WR)",
      "gave": "Tyler Allgeier (RB)",
-     "net": -42,
-     "grade": "F"
+     "net": -33.5,
+     "grade": "D"
     }
    ]
   },
@@ -2272,15 +2435,15 @@
      "team": "The anomaly’s",
      "got": "Colston Loveland (TE)",
      "gave": "DK Metcalf (WR)",
-     "net": -5.1,
-     "grade": "C"
+     "net": -0.4,
+     "grade": "C+"
     },
     {
      "team": "Big Dabolls",
      "got": "DK Metcalf (WR)",
      "gave": "Colston Loveland (TE)",
-     "net": -16.2,
-     "grade": "D+"
+     "net": 1.5,
+     "grade": "C+"
     }
    ]
   },
@@ -2293,15 +2456,15 @@
      "team": "Jalen rams me",
      "got": "Brian Thomas Jr. (WR), Kenneth Walker III (RB)",
      "gave": "Jalen Coker (WR), Jeremiyah Love (RB), Bo Nix (QB), Tee Higgins (WR)",
-     "net": -29.6,
+     "net": -26.1,
      "grade": "D"
     },
     {
      "team": "Aaron Rodgers LSD",
      "got": "Jalen Coker (WR), Jeremiyah Love (RB), Bo Nix (QB), Tee Higgins (WR)",
      "gave": "Brian Thomas Jr. (WR), Kenneth Walker III (RB)",
-     "net": 84.8,
-     "grade": "A+"
+     "net": 30.5,
+     "grade": "A-"
     }
    ]
   },
@@ -2314,15 +2477,15 @@
      "team": "Big Dabolls",
      "got": "Braelon Allen (RB)",
      "gave": "Khalil Shakir (WR)",
-     "net": 21.2,
+     "net": 20.5,
      "grade": "B+"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Khalil Shakir (WR)",
      "gave": "Braelon Allen (RB)",
-     "net": -31.9,
-     "grade": "D"
+     "net": -17.5,
+     "grade": "D+"
     }
    ]
   },
@@ -2335,14 +2498,14 @@
      "team": "Rat",
      "got": "Jameson Williams (WR), Saquon Barkley (RB)",
      "gave": "Dalton Schultz (TE), Justin Jefferson (WR)",
-     "net": -30.2,
-     "grade": "D"
+     "net": -15.3,
+     "grade": "D+"
     },
     {
      "team": "The Park",
      "got": "Dalton Schultz (TE), Justin Jefferson (WR)",
      "gave": "Jameson Williams (WR), Saquon Barkley (RB)",
-     "net": 19.2,
+     "net": 13.6,
      "grade": "B+"
     }
    ]
@@ -2356,14 +2519,14 @@
      "team": "Jalen rams me",
      "got": "DeVonta Smith (WR), De'Von Achane (RB), Germie Bernard (WR)",
      "gave": "Davante Adams (WR), Quinshon Judkins (RB), Malik Nabers (WR)",
-     "net": -168.3,
+     "net": -60.5,
      "grade": "F"
     },
     {
      "team": "Fighting O'Dons",
      "got": "Davante Adams (WR), Quinshon Judkins (RB), Malik Nabers (WR)",
      "gave": "DeVonta Smith (WR), De'Von Achane (RB), Germie Bernard (WR)",
-     "net": 150.2,
+     "net": 62.9,
      "grade": "A+"
     }
    ]
@@ -2377,15 +2540,15 @@
      "team": "The anomaly’s",
      "got": "TreVeyon Henderson (RB), Tyler Allgeier (RB)",
      "gave": "Kenny Gainwell (RB)",
-     "net": 23.3,
-     "grade": "A-"
+     "net": 47,
+     "grade": "A"
     },
     {
      "team": "Stone Cold Dons",
      "got": "Kenny Gainwell (RB)",
      "gave": "TreVeyon Henderson (RB), Tyler Allgeier (RB)",
-     "net": -29.9,
-     "grade": "D"
+     "net": -49.5,
+     "grade": "F"
     }
    ]
   },
@@ -2398,115 +2561,115 @@
      "team": "Aaron Rodgers LSD",
      "got": "Jacory Croskey-Merritt (RB)",
      "gave": "MarShawn Lloyd (RB)",
-     "net": 11.2,
-     "grade": "B"
+     "net": 21.2,
+     "grade": "B+"
     },
     {
      "team": "A-Rock Balls",
      "got": "MarShawn Lloyd (RB)",
      "gave": "Jacory Croskey-Merritt (RB)",
-     "net": -8.3,
-     "grade": "C-"
+     "net": -15.9,
+     "grade": "D+"
     }
    ]
   }
  ],
  "tradeLedger": [
   {
-   "team": "Trust The Process",
-   "trades": 10,
-   "net": 175.5,
-   "gpa": 2.95,
-   "overall": "B"
-  },
-  {
    "team": "Aaron Rodgers LSD",
    "trades": 5,
-   "net": 172.3,
-   "gpa": 3.12,
-   "overall": "B"
-  },
-  {
-   "team": "Fighting O'Dons",
-   "trades": 15,
-   "net": 158.5,
-   "gpa": 2.49,
-   "overall": "C+"
-  },
-  {
-   "team": "A-Rock Balls",
-   "trades": 5,
-   "net": 99.9,
-   "gpa": 2.2,
-   "overall": "C+"
-  },
-  {
-   "team": "Big Dabolls",
-   "trades": 7,
-   "net": 99.2,
-   "gpa": 3.09,
-   "overall": "B"
-  },
-  {
-   "team": "The Park",
-   "trades": 6,
-   "net": 50.9,
-   "gpa": 2.78,
-   "overall": "B-"
+   "net": 164.8,
+   "gpa": 3.6,
+   "overall": "A-"
   },
   {
    "team": "The anomaly’s",
    "trades": 12,
-   "net": 46.1,
-   "gpa": 2.16,
-   "overall": "C+"
+   "net": 120.0,
+   "gpa": 2.66,
+   "overall": "B-"
   },
   {
-   "team": "Vert",
-   "trades": 3,
-   "net": 43.9,
-   "gpa": 2.63,
+   "team": "Trust The Process",
+   "trades": 10,
+   "net": 108.1,
+   "gpa": 2.79,
    "overall": "B-"
+  },
+  {
+   "team": "Big Dabolls",
+   "trades": 7,
+   "net": 72.0,
+   "gpa": 2.93,
+   "overall": "B"
   },
   {
    "team": "Team Goobz",
    "trades": 6,
-   "net": 37.0,
+   "net": 67.2,
    "gpa": 2.88,
    "overall": "B"
   },
   {
-   "team": "The DBC's",
+   "team": "Vert",
    "trades": 3,
-   "net": -6.0,
-   "gpa": 2.2,
-   "overall": "C+"
+   "net": 52.9,
+   "gpa": 2.67,
+   "overall": "B-"
   },
   {
-   "team": "Rat",
-   "trades": 9,
-   "net": -134.1,
-   "gpa": 1.77,
+   "team": "A-Rock Balls",
+   "trades": 5,
+   "net": 16.4,
+   "gpa": 1.72,
    "overall": "C-"
+  },
+  {
+   "team": "The DBC's",
+   "trades": 3,
+   "net": -6.1,
+   "gpa": 2.1,
+   "overall": "C"
+  },
+  {
+   "team": "Fighting O'Dons",
+   "trades": 15,
+   "net": -6.6,
+   "gpa": 2.33,
+   "overall": "C+"
   },
   {
    "team": "Jalen rams me",
    "trades": 27,
-   "net": -154.1,
-   "gpa": 2.07,
+   "net": -77.4,
+   "gpa": 2.04,
    "overall": "C"
+  },
+  {
+   "team": "Rat",
+   "trades": 9,
+   "net": -79.9,
+   "gpa": 1.99,
+   "overall": "C"
+  },
+  {
+   "team": "The Park",
+   "trades": 6,
+   "net": -88.3,
+   "gpa": 1.65,
+   "overall": "C-"
   },
   {
    "team": "Stone Cold Dons",
    "trades": 16,
-   "net": -164.1,
-   "gpa": 1.91,
-   "overall": "C"
+   "net": -144.3,
+   "gpa": 1.84,
+   "overall": "C-"
   },
   {
    "team": "The Overload",
    "trades": 2,
-   "net": -181.4,
+   "net": -150.9,
    "gpa": 0.0,
    "overall": "F"
   }
@@ -2591,11 +2754,11 @@
    ]
   },
   {
-   "id": "gotw-w12",
-   "q": "Game of the week: Rat (6-5) vs Trust The Process (5-6) in The Man vs The Mouse. Who wins?",
+   "id": "gotw-w14",
+   "q": "Game of the week: Team Goobz (7-6) vs Jalen rams me (6-7), with a playoff spot on the line. Who wins?",
    "opts": [
-    "Rat",
-    "Trust The Process"
+    "Team Goobz",
+    "Jalen rams me"
    ],
    "votes": [
     0,
@@ -2682,12 +2845,12 @@
    "owner": "Ben Frey",
    "seasons": 5,
    "completed": 4,
-   "wins": 39,
-   "losses": 28,
-   "winPct": 0.582,
-   "pfPerGame": 116.0,
-   "allPlayPct": 0.54,
-   "luck": 2.74,
+   "wins": 40,
+   "losses": 29,
+   "winPct": 0.58,
+   "pfPerGame": 115.8,
+   "allPlayPct": 0.538,
+   "luck": 2.82,
    "titles": 1,
    "finals": 1,
    "playoffApps": 4,
@@ -2705,12 +2868,12 @@
    "owner": "Zach O'Donoghue",
    "seasons": 5,
    "completed": 4,
-   "wins": 41,
+   "wins": 43,
    "losses": 26,
-   "winPct": 0.612,
-   "pfPerGame": 123.6,
-   "allPlayPct": 0.626,
-   "luck": -0.9,
+   "winPct": 0.623,
+   "pfPerGame": 123.4,
+   "allPlayPct": 0.623,
+   "luck": 0.02,
    "titles": 2,
    "finals": 1,
    "playoffApps": 3,
@@ -2728,12 +2891,12 @@
    "owner": "John Reese",
    "seasons": 5,
    "completed": 4,
-   "wins": 33,
-   "losses": 34,
+   "wins": 34,
+   "losses": 35,
    "winPct": 0.493,
-   "pfPerGame": 116.0,
-   "allPlayPct": 0.521,
-   "luck": -2.34,
+   "pfPerGame": 116.2,
+   "allPlayPct": 0.524,
+   "luck": -2.57,
    "titles": 1,
    "finals": 1,
    "playoffApps": 4,
@@ -2752,11 +2915,11 @@
    "seasons": 5,
    "completed": 4,
    "wins": 26,
-   "losses": 41,
-   "winPct": 0.388,
-   "pfPerGame": 110.4,
-   "allPlayPct": 0.449,
-   "luck": -3.88,
+   "losses": 43,
+   "winPct": 0.377,
+   "pfPerGame": 110.6,
+   "allPlayPct": 0.453,
+   "luck": -5.03,
    "titles": 1,
    "finals": 1,
    "playoffApps": 2,
@@ -2774,11 +2937,11 @@
    "owner": "John Francis",
    "seasons": 2,
    "completed": 1,
-   "wins": 14,
-   "losses": 11,
-   "winPct": 0.56,
-   "pfPerGame": 115.3,
-   "allPlayPct": 0.572,
+   "wins": 15,
+   "losses": 12,
+   "winPct": 0.556,
+   "pfPerGame": 115.7,
+   "allPlayPct": 0.567,
    "luck": -0.32,
    "titles": 0,
    "finals": 0,
@@ -2797,12 +2960,12 @@
    "owner": "lukas bosefski",
    "seasons": 2,
    "completed": 1,
-   "wins": 17,
-   "losses": 8,
-   "winPct": 0.68,
-   "pfPerGame": 112.0,
-   "allPlayPct": 0.513,
-   "luck": 4.15,
+   "wins": 18,
+   "losses": 9,
+   "winPct": 0.667,
+   "pfPerGame": 111.5,
+   "allPlayPct": 0.509,
+   "luck": 4.23,
    "titles": 0,
    "finals": 1,
    "playoffApps": 1,
@@ -2820,11 +2983,11 @@
    "owner": "Brighton Caushaj",
    "seasons": 4,
    "completed": 3,
-   "wins": 33,
-   "losses": 20,
-   "winPct": 0.623,
-   "pfPerGame": 112.2,
-   "allPlayPct": 0.519,
+   "wins": 34,
+   "losses": 21,
+   "winPct": 0.618,
+   "pfPerGame": 111.5,
+   "allPlayPct": 0.518,
    "luck": 5.62,
    "titles": 0,
    "finals": 0,
@@ -2843,12 +3006,12 @@
    "owner": "Elijah Dembe",
    "seasons": 5,
    "completed": 4,
-   "wins": 36,
-   "losses": 31,
-   "winPct": 0.537,
+   "wins": 37,
+   "losses": 32,
+   "winPct": 0.536,
    "pfPerGame": 111.4,
-   "allPlayPct": 0.462,
-   "luck": 4.68,
+   "allPlayPct": 0.465,
+   "luck": 4.53,
    "titles": 0,
    "finals": 2,
    "playoffApps": 3,
@@ -2866,12 +3029,12 @@
    "owner": "Holden Wright",
    "seasons": 5,
    "completed": 4,
-   "wins": 32,
+   "wins": 34,
    "losses": 35,
-   "winPct": 0.478,
-   "pfPerGame": 113.3,
-   "allPlayPct": 0.503,
-   "luck": -1.77,
+   "winPct": 0.493,
+   "pfPerGame": 113.9,
+   "allPlayPct": 0.513,
+   "luck": -1.46,
    "titles": 0,
    "finals": 0,
    "playoffApps": 2,
@@ -2889,12 +3052,12 @@
    "owner": "Samuel Vert",
    "seasons": 5,
    "completed": 4,
-   "wins": 35,
-   "losses": 32,
+   "wins": 36,
+   "losses": 33,
    "winPct": 0.522,
    "pfPerGame": 117.8,
    "allPlayPct": 0.537,
-   "luck": -1.04,
+   "luck": -1.12,
    "titles": 0,
    "finals": 0,
    "playoffApps": 1,
@@ -2913,11 +3076,11 @@
    "seasons": 5,
    "completed": 4,
    "wins": 31,
-   "losses": 36,
-   "winPct": 0.463,
-   "pfPerGame": 111.5,
-   "allPlayPct": 0.473,
-   "luck": -0.94,
+   "losses": 38,
+   "winPct": 0.449,
+   "pfPerGame": 110.3,
+   "allPlayPct": 0.462,
+   "luck": -1.09,
    "titles": 0,
    "finals": 1,
    "playoffApps": 2,
@@ -2935,12 +3098,12 @@
    "owner": "Christopher Bosefski",
    "seasons": 5,
    "completed": 4,
-   "wins": 31,
+   "wins": 33,
    "losses": 36,
-   "winPct": 0.463,
-   "pfPerGame": 113.3,
-   "allPlayPct": 0.49,
-   "luck": -1.77,
+   "winPct": 0.478,
+   "pfPerGame": 113.9,
+   "allPlayPct": 0.5,
+   "luck": -1.46,
    "titles": 0,
    "finals": 0,
    "playoffApps": 2,
@@ -2958,12 +3121,12 @@
    "owner": "Danny Stevens",
    "seasons": 5,
    "completed": 4,
-   "wins": 27,
-   "losses": 40,
-   "winPct": 0.403,
+   "wins": 28,
+   "losses": 41,
+   "winPct": 0.406,
    "pfPerGame": 110.5,
-   "allPlayPct": 0.443,
-   "luck": -2.64,
+   "allPlayPct": 0.441,
+   "luck": -2.41,
    "titles": 0,
    "finals": 0,
    "playoffApps": 1,
@@ -2982,11 +3145,11 @@
    "seasons": 5,
    "completed": 4,
    "wins": 27,
-   "losses": 40,
-   "winPct": 0.403,
-   "pfPerGame": 109.1,
-   "allPlayPct": 0.442,
-   "luck": -2.7,
+   "losses": 42,
+   "winPct": 0.391,
+   "pfPerGame": 108.0,
+   "allPlayPct": 0.431,
+   "luck": -2.85,
    "titles": 0,
    "finals": 0,
    "playoffApps": 3,
@@ -3603,12 +3766,12 @@
     143.78
    ],
    [
-    2022,
-    17,
-    "Alex Reese",
-    "Zach O'Donoghue",
-    57.06,
-    127.16
+    2026,
+    12,
+    "Brighton Caushaj",
+    "lukas bosefski",
+    54.7,
+    137.32
    ]
   ],
   "blow": [
@@ -3638,19 +3801,19 @@
    ],
    [
     2026,
+    12,
+    "lukas bosefski",
+    "Brighton Caushaj",
+    137.32,
+    54.7
+   ],
+   [
+    2026,
     10,
     "Trevor Illson",
     "Alex Reese",
     173.34,
     90.76
-   ],
-   [
-    2025,
-    6,
-    "Zach O'Donoghue",
-    "Christopher Bosefski",
-    161.36,
-    78.94
    ]
   ],
   "close": [
@@ -3759,6 +3922,11 @@
     "2025 W5 – W13"
    ],
    [
+    "Zach O'Donoghue",
+    9,
+    "2026 W5 – W13 (active)"
+   ],
+   [
     "Alex Reese",
     7,
     "2022 W11 – 2023 W3"
@@ -3767,11 +3935,6 @@
     "Ben Frey",
     7,
     "2025 W12 – 2026 W4"
-   ],
-   [
-    "Zach O'Donoghue",
-    7,
-    "2026 W5 – W11 (active)"
    ],
    [
     "Elijah Dembe",
@@ -4119,101 +4282,101 @@
  "medianCareer": [
   [
    "John Francis",
-   16,
-   9,
-   14,
-   11
+   17,
+   10,
+   15,
+   12
   ],
   [
    "Zach O'Donoghue",
-   42,
-   25,
-   41,
+   43,
+   26,
+   43,
    26
   ],
   [
    "Brighton Caushaj",
-   29,
-   24,
-   33,
-   20
+   30,
+   25,
+   34,
+   21
   ],
   [
    "Ben Frey",
-   38,
-   29,
    39,
-   28
+   30,
+   40,
+   29
   ],
   [
    "Samuel Vert",
-   38,
-   29,
-   35,
-   32
+   39,
+   30,
+   36,
+   33
   ],
   [
    "Elijah Dembe",
-   36,
-   31,
-   36,
-   31
+   37,
+   32,
+   37,
+   32
   ],
   [
    "Alex Reese",
    35,
-   32,
+   34,
    31,
-   36
+   38
   ],
   [
    "John Reese",
-   33,
    34,
-   33,
-   34
+   35,
+   34,
+   35
   ],
   [
    "Christopher Bosefski",
-   32,
+   34,
    35,
-   31,
+   33,
    36
   ],
   [
    "Trevor Illson",
-   32,
-   35,
+   33,
+   36,
    26,
-   41
+   43
   ],
   [
    "Holden Wright",
-   33,
+   35,
    34,
-   32,
+   34,
    35
   ],
   [
    "lukas bosefski",
-   11,
-   14,
-   17,
-   8
+   12,
+   15,
+   18,
+   9
   ],
   [
    "Matthew Reese",
    26,
-   41,
+   43,
    27,
-   40
+   42
   ],
   [
    "Danny Stevens",
-   24,
-   43,
-   27,
-   40
+   25,
+   44,
+   28,
+   41
   ]
  ],
  "topTrades": [
@@ -4965,11 +5128,18 @@
    "z": "Elijah Dembe",
    "xt": "Trust The Process",
    "zt": "Rat",
-   "xw": 5,
+   "xw": 6,
    "zw": 2,
-   "xpf": 871.6,
-   "zpf": 729.1,
+   "xpf": 1020.5,
+   "zpf": 823.0,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 148.9,
+     "zp": 93.9
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5020,8 +5190,8 @@
      "zp": 110.46
     }
    ],
-   "blurb": "The grudge with a ring in it. John beat Elijah in the 2024 championship, 178.48 to 163.66, and in the 2022 third-place game, where Rat put up a historically sad 22.48. Elijah got one back in Week 4 this year, 144.12 to 120.82. Week 12 decides who gets to talk.",
-   "next": "Week 12",
+   "blurb": "The grudge with a ring in it, and John just widened the gap. Trust The Process beat Rat 148.9 to 93.9 in Week 12 behind 42 from Rhamondre Stevenson, and John now leads 6-2, with the 2024 championship (178.48 to 163.66) and the 2022 third-place game (109.6 to 22.48) in the pile. Elijah's Week 4 win, 144.12 to 120.82, is his only one since 2024.",
+   "next": "2027 Week 4",
    "name": "The Man vs The Mouse"
   },
   {
@@ -5029,11 +5199,18 @@
    "z": "Matthew Reese",
    "xt": "Aaron Rodgers LSD",
    "zt": "The Park",
-   "xw": 2,
+   "xw": 3,
    "zw": 5,
-   "xpf": 721.4,
-   "zpf": 776.3,
+   "xpf": 869.8,
+   "zpf": 856.8,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 148.4,
+     "zp": 80.44
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5084,8 +5261,8 @@
      "zp": 132.76
     }
    ],
-   "blurb": "Matthew owns this one, 5-2, including both postseason meetings. Holden finally won in Week 4 this year, 82.46 to 61.82, in one of the ugliest games the league has ever seen: 144.28 combined points. Both of these teams should be embarrassed.",
-   "next": "Week 12",
+   "blurb": "Holden has won two straight: 82.46 to 61.82 in Week 4, then 148.4 to 80.44 in Week 12 on 43 from DeVonta Smith. Matthew still leads 5-3 and owns both postseason meetings, but the all-time points just flipped to Holden, 869.8 to 856.8.",
+   "next": "2027 Week 4",
    "name": "The Corporate Bowl"
   },
   {
@@ -5093,11 +5270,18 @@
    "z": "Ben Frey",
    "xt": "Stone Cold Dons",
    "zt": "Big Dabolls",
-   "xw": 2,
+   "xw": 3,
    "zw": 3,
-   "xpf": 484.8,
-   "zpf": 511.5,
+   "xpf": 617.7,
+   "zpf": 619.7,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 132.84,
+     "zp": 108.22
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5134,8 +5318,8 @@
      "zp": 104.86
     }
    ],
-   "blurb": "The tightest series on the board. Ben leads 3-2, the total points are separated by 26.7 across five games, and Ben took Week 4 this year, 101.88 to 92.30. Danny is 1-6 and a Week 12 upset would make his whole damn season.",
-   "next": "Week 12",
+   "blurb": "Dead even. Danny Stevens beat Ben Frey 132.84 to 108.22 in Week 12 to tie the series 3-3, and across six meetings the two sides are separated by 2.0 points, 619.7 to 617.7. Ben took Week 4 this year, 101.88 to 92.30. The tightest series on the board just got tighter.",
+   "next": "2027 Week 4",
    "name": "The Battle For The Park"
   },
   {
@@ -5144,10 +5328,17 @@
    "xt": "The anomaly’s",
    "zt": "Fighting O'Dons",
    "xw": 1,
-   "zw": 2,
-   "xpf": 327.4,
-   "zpf": 429.9,
+   "zw": 3,
+   "xpf": 459.9,
+   "zpf": 567.0,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 132.46,
+     "zp": 137.04
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5170,8 +5361,8 @@
      "zp": 119.54
     }
    ],
-   "blurb": "Zach leads 2-1, and the one that hurts is the 2025 playoff game: Zach dropped 172.56 and buried John Francis by 68.6. John Francis got revenge in Week 4 this year by 2.74, 140.56 to 137.82. Week 12 is the rubber match.",
-   "next": "Week 12",
+   "blurb": "Zach leads 3-1. He won the Week 12 rubber match 137.04 to 132.46 while John Francis got 48.2 from Jahmyr Gibbs and left Michael Mayer's 18.3 on the bench. Add the 2025 playoff beatdown (172.56 to 104) and Zach owns the living room until 2027. John Francis's lone win: Week 4 this year, by 2.74.",
+   "next": "2027 Week 4",
    "name": "The Living Room Bowl"
   },
   {
@@ -5179,11 +5370,18 @@
    "z": "Alex Reese",
    "xt": "Vert",
    "zt": "A-Rock Balls",
-   "xw": 4,
+   "xw": 5,
    "zw": 2,
-   "xpf": 851.6,
-   "zpf": 727.6,
+   "xpf": 985.2,
+   "zpf": 797.9,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 133.56,
+     "zp": 70.3
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5227,8 +5425,8 @@
      "zp": 145.46
     }
    ],
-   "blurb": "Vert leads 4-2 and just hung 161.6 on Alex in Week 4, a 73.9-point beatdown and Vert's best score of the year. Both of Alex's wins came in 2025. A-Rock is 1-6 and needs a miracle in Week 12.",
-   "next": "Week 12",
+   "blurb": "Vert leads 5-2 and beat Alex twice this year by a combined 137.18: 161.6 to 87.68 in Week 4 and 133.56 to 70.3 in Week 12. Both of Alex's wins came in 2025.",
+   "next": "2027 Week 4",
    "name": "The Cardio Bowl"
   },
   {
@@ -5237,10 +5435,17 @@
    "xt": "Jalen rams me",
    "zt": "The DBC's",
    "xw": 1,
-   "zw": 2,
-   "xpf": 374.0,
-   "zpf": 389.9,
+   "zw": 3,
+   "xpf": 428.7,
+   "zpf": 527.2,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 54.7,
+     "zp": 137.32
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5263,8 +5468,8 @@
      "zp": 133.1
     }
    ],
-   "blurb": "The newest rivalry and already spicy. lukas knocked Brighton out of the 2025 semifinals by 3.24 points, then beat him again by 20.8 in Week 4 this year. Brighton won the first meeting and hasn't won since.",
-   "next": "Week 12",
+   "blurb": "lukas leads 3-1, and the last one was ugly: 137.32 to 54.7 in Week 12, the fourth-biggest blowout in league history, with Cam Ward's 24.42 on Brighton's bench. lukas also knocked Brighton out of the 2025 semifinals by 3.24. Brighton won the first meeting and hasn't won since.",
+   "next": "2027 Week 4",
    "name": "The Keyboard Bowl"
   },
   {
@@ -5273,10 +5478,17 @@
    "xt": "The Overload",
    "zt": "Team Goobz",
    "xw": 4,
-   "zw": 6,
-   "xpf": 1114.4,
-   "zpf": 1204.4,
+   "zw": 7,
+   "xpf": 1226.3,
+   "zpf": 1359.8,
    "games": [
+    {
+     "season": 2026,
+     "week": 12,
+     "kind": "Regular season",
+     "xp": 111.84,
+     "zp": 155.34
+    },
     {
      "season": 2026,
      "week": 4,
@@ -5348,8 +5560,8 @@
      "zp": 127.88
     }
    ],
-   "blurb": "The most-played rivalry in the league: 10 meetings. Bosefski leads 6-4 and has won three straight, including a 146.86 to 68.18 consolation-game massacre in 2024. Trevor won the 2023 third-place game. Week 4 this year went to Goobz by 2.86.",
-   "next": "Week 12",
+   "blurb": "The most-played rivalry in the league, now 11 meetings. Bosefski leads 7-4 and has won four straight, capped by a 155.34 to 111.84 week-high in Week 12 that wasted Chuba Hubbard's 44 for Trevor. Trevor's highlight is still the 2023 third-place game.",
+   "next": "2027 Week 4",
    "name": "The Uck Bowl"
   }
  ],
@@ -5757,6 +5969,19 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "beat-20261202-am",
+   "week": 13,
+   "tag": "THROWBACK",
+   "hot": false,
+   "title": "Dec. 15, 2024: The 6-8 eighth seed drops 170.7 on the No. 1 seed",
+   "dek": "Matthew Reese's The Park beat 10-4 Jalen rams me 170.70 to 102.74 in the 2024 quarterfinals, with 41.06 points of Jared Goff on the bench.",
+   "body": [
+    "The Park backed into the 2024 playoffs as the No. 8 seed at 6-8, with 1,544.02 points, the fewest of the eight playoff teams. Then Davante Adams put up 42.8, Lamar Jackson 36.1, Jahmyr Gibbs 28.4 and Jerry Jeudy 21.8, and Brighton Caushaj's top-seeded team lost by 67.96. The backup quarterback, Jared Goff, scored 41.06 on the bench. Brighton, for his part, started Gus Edwards (2.3) over Ameer Abdullah (19.6) and Jerome Ford (18.4).",
+    "Rat ended the run in the semifinal, 132.54 to 121.38. Matthew then took third place by beating Vert 82.32 to 82.18, a 0.14-point win with Gibbs (26.3) and Jeudy (21.4) both on his bench. That was two years ago. Today The Park are 3-9 and mathematically out, because this year 6-8 wasn't going to be available either."
+   ],
+   "posted": "2026-12-02T16:51:56-05:00"
+  },
   {
    "id": "sunnight-20261130",
    "week": 12,
