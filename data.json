@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 8, 2026",
+  "updated": "Dec 9, 2026",
   "week": 13,
   "next": 14,
   "season": 2026
@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261209-am",
+   "week": 14,
+   "tag": "TRADE WIRE",
+   "hot": true,
+   "title": "O'Dons send Breece Hall back to Brighton, with Saquon, for Jacobs",
+   "dek": "Zach O'Donoghue turns two running backs into one before Week 14, and Brighton Caushaj's 28th trade brings Hall home four weeks after shipping him out.",
+   "body": [
+    "The Fighting O'Dons sent Saquon Barkley and Breece Hall to Jalen rams me on Tuesday for Josh Jacobs. Jacobs (13.63 points a game) goes straight in next to Bucky Irving for a 10-3 team on a nine-game win streak that still needs to beat 3-10 Stone Cold Dons to keep the No. 1 seed in play. ESPN projects him for 15.6 this week.",
+    "For Brighton it's trade No. 28 and a reunion: he shipped Hall (12.9 a game) to Zach on Nov. 10. Barkley (9.67) starts next to Zach Charbonnet and Hall goes in at flex, 25.9 projected between them, for a 6-7 team that has to beat Goobz Sunday and needs Vert to beat The anomaly's. \"We never stopped loving Breece,\" a team source said. \"We just needed to see other running backs.\""
+   ],
+   "posted": "2026-12-09T10:27:00-05:00"
+  },
+  {
    "id": "tiebreakers-20261208",
    "week": 14,
    "tag": "PLAYOFF PICTURE",
@@ -1218,45 +1231,6 @@
     "Week 12, the Keyboard Bowl: lukas bosefski's DBC's 137.32, Jalen rams me 54.7. Brighton started Matthew Stafford, who scored 3.6, and benched Cam Ward, who scored 24.42. Darren Waller added 2.4 and the Packers D/ST 2. The 54.7 is the fifth-lowest score the league has ever seen, and the 82.62-point margin is the fourth-biggest blowout in the record book.",
     "It's Brighton's second entry on the all-time low list this season, after the 51.84 in Week 1. The bounce-back: in Week 13 Ward started and scored 26.1, Zach Charbonnet added 26.5, and Jalen rams me posted the week-high 131.3 over the Stone Cold Dons. At 6-7, Brighton is alive at 18.5% and plays Team Goobz with the season on the line."
    ]
-  },
-  {
-   "id": "trade-desk-20261208",
-   "week": 13,
-   "tag": "TRADE DESK",
-   "hot": false,
-   "posted": "2026-12-08T10:15:00-05:00",
-   "title": "Trade re-grades: the Bo Nix deal drops from A+ to D+",
-   "dek": "With 13 weeks of actual points in, the Trade Desk re-graded all 63 trades. Aaron Rodgers LSD lead the ledger at +164.8.",
-   "body": [
-    "No new trades this week; the last one was the Davante Adams and David Montgomery for Jaylen Warren deal on Nov. 24. But real points keep replacing projections, and some grades just got torched. Trust The Process's Week 9 pickup of Bo Nix for Khalil Shakir graded out A+ at +73.5. Nix has since scored 15.68, 11.5, 1.46 and 22.42 around a bye, and the deal now sits at −12.2, a D+. Shakir scored 20 for LSD in Week 13.",
-    "LSD's five trades are worth +164.8 to their lineup and an A- overall. The anomaly’s jump to second at +120.0, led by the Jahmyr Gibbs trade (+55.4, A+) and the Week 5 Blake Corum, Brian Thomas Jr. and Malik Washington haul (+79.2, A+). At the bottom: The Overload, two trades, two F's, −150.9, and the Stone Cold Dons at −144.3 over 16 deals."
-   ]
-  },
-  {
-   "id": "beat-20261205-pm",
-   "week": 13,
-   "tag": "BYE WEEK CRUNCH",
-   "hot": false,
-   "title": "Byes take 29.5 a game from Rat; LSD's backup TE already cashed",
-   "dek": "The Colts, Raiders, Jets and Ravens are off in Week 13, and Holden Wright's fill-in tight end has already beaten his average.",
-   "body": [
-    "The four-team bye landed unevenly. Rat lose Zay Flowers (16.1 a game) and Garrett Wilson (13.4) for their game against The Overload, who lose only Tre Tucker. Stone Cold Dons are without Derrick Henry and kicker Spencer Shrader, and The anomaly’s are starting Corey Kiner (3.4) and Nate Boerkircher (3.5) in place of Braelon Allen and Michael Mayer. The DBC's and Trust The Process have nobody off.",
-    "Aaron Rodgers LSD drew the 10-2 DBC's and lost Tyler Warren (10.2) to the Colts' bye. Wright's answer was Colby Parkinson, a 4.8-a-game tight end, who played Thursday night and posted 6.9, beating his projection by a tenth. \"He was told to be available,\" a team source said. \"He was available.\" LSD's other eight starters haven't played yet."
-   ],
-   "posted": "2026-12-05T20:47:00-05:00"
-  },
-  {
-   "id": "beat-20261203-am",
-   "week": 13,
-   "tag": "BEAT REPORT",
-   "hot": true,
-   "title": "Big Dabolls sign both sides of Eagles-Cardinals with Taylor on bye",
-   "dek": "Ben Frey added Will Shipley and the Cardinals defense on Wednesday, with Jonathan Taylor's 17.1 points a game sitting out Week 13 against 9-3 Vert.",
-   "body": [
-    "Jonathan Taylor leads the Big Dabolls with 205.5 points, and the Colts are on bye this week. So on Wednesday Ben Frey went shopping and came back with Eagles running back Will Shipley (3.6 a game) and the Cardinals defense (2.8 a game), who play each other in Arizona on Sunday. “Whoever wins, we've got a guy on that side,” a team source said.",
-    "Devin Singletary, at 5.6 a game, currently holds an RB slot. The 7-5 Dabolls have lost two straight, one of them the 48.24 now in the record book, and draw 9-3 Vert next."
-   ],
-   "posted": "2026-12-03T15:36:44-05:00"
   }
  ],
  "storylines": [
@@ -5989,6 +5963,45 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "trade-desk-20261208",
+   "week": 13,
+   "tag": "TRADE DESK",
+   "hot": false,
+   "posted": "2026-12-08T10:15:00-05:00",
+   "title": "Trade re-grades: the Bo Nix deal drops from A+ to D+",
+   "dek": "With 13 weeks of actual points in, the Trade Desk re-graded all 63 trades. Aaron Rodgers LSD lead the ledger at +164.8.",
+   "body": [
+    "No new trades this week; the last one was the Davante Adams and David Montgomery for Jaylen Warren deal on Nov. 24. But real points keep replacing projections, and some grades just got torched. Trust The Process's Week 9 pickup of Bo Nix for Khalil Shakir graded out A+ at +73.5. Nix has since scored 15.68, 11.5, 1.46 and 22.42 around a bye, and the deal now sits at −12.2, a D+. Shakir scored 20 for LSD in Week 13.",
+    "LSD's five trades are worth +164.8 to their lineup and an A- overall. The anomaly’s jump to second at +120.0, led by the Jahmyr Gibbs trade (+55.4, A+) and the Week 5 Blake Corum, Brian Thomas Jr. and Malik Washington haul (+79.2, A+). At the bottom: The Overload, two trades, two F's, −150.9, and the Stone Cold Dons at −144.3 over 16 deals."
+   ]
+  },
+  {
+   "id": "beat-20261205-pm",
+   "week": 13,
+   "tag": "BYE WEEK CRUNCH",
+   "hot": false,
+   "title": "Byes take 29.5 a game from Rat; LSD's backup TE already cashed",
+   "dek": "The Colts, Raiders, Jets and Ravens are off in Week 13, and Holden Wright's fill-in tight end has already beaten his average.",
+   "body": [
+    "The four-team bye landed unevenly. Rat lose Zay Flowers (16.1 a game) and Garrett Wilson (13.4) for their game against The Overload, who lose only Tre Tucker. Stone Cold Dons are without Derrick Henry and kicker Spencer Shrader, and The anomaly’s are starting Corey Kiner (3.4) and Nate Boerkircher (3.5) in place of Braelon Allen and Michael Mayer. The DBC's and Trust The Process have nobody off.",
+    "Aaron Rodgers LSD drew the 10-2 DBC's and lost Tyler Warren (10.2) to the Colts' bye. Wright's answer was Colby Parkinson, a 4.8-a-game tight end, who played Thursday night and posted 6.9, beating his projection by a tenth. \"He was told to be available,\" a team source said. \"He was available.\" LSD's other eight starters haven't played yet."
+   ],
+   "posted": "2026-12-05T20:47:00-05:00"
+  },
+  {
+   "id": "beat-20261203-am",
+   "week": 13,
+   "tag": "BEAT REPORT",
+   "hot": true,
+   "title": "Big Dabolls sign both sides of Eagles-Cardinals with Taylor on bye",
+   "dek": "Ben Frey added Will Shipley and the Cardinals defense on Wednesday, with Jonathan Taylor's 17.1 points a game sitting out Week 13 against 9-3 Vert.",
+   "body": [
+    "Jonathan Taylor leads the Big Dabolls with 205.5 points, and the Colts are on bye this week. So on Wednesday Ben Frey went shopping and came back with Eagles running back Will Shipley (3.6 a game) and the Cardinals defense (2.8 a game), who play each other in Arizona on Sunday. “Whoever wins, we've got a guy on that side,” a team source said.",
+    "Devin Singletary, at 5.6 a game, currently holds an RB slot. The 7-5 Dabolls have lost two straight, one of them the 48.24 now in the record book, and draw 9-3 Vert next."
+   ],
+   "posted": "2026-12-03T15:36:44-05:00"
+  },
   {
    "id": "beat-20261202-am",
    "week": 13,
