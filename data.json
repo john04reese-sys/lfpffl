@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 9, 2026",
+  "updated": "Dec 10, 2026",
   "week": 13,
   "next": 14,
   "season": 2026
@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261210-am",
+   "week": 14,
+   "tag": "TRADE WIRE",
+   "hot": true,
+   "title": "DBC's send McBride and Tuten to LSD for a four-player package",
+   "dek": "Three days after Aaron Rodgers LSD held them to 74.22, the No. 1-seeded DBC's trade with them: Trey McBride and Bhayshul Tuten for Tee Higgins, Tyler Warren, Jacory Croskey-Merritt and Jeremiyah Love.",
+   "body": [
+    "Both teams have clinched, so this is a playoff trade made in Week 14. The DBC's (10-3) gave up McBride (16.8 points a game) and Tuten (15.58) and took back Higgins (18.37), Warren (10.2), Croskey-Merritt (11.03) and Love (8.9, on IR). It is lukas bosefski's second Warren deal in about two weeks. The first one was Jaylen.",
+    "The timing is odd. McBride's Cardinals are on bye this week, so Colby Parkinson (4.75 a game) keeps LSD's tight end job for one more Sunday against The Overload, while Tuten goes straight into the flex. On the other side, Warren takes over at tight end and Croskey-Merritt at running back as the DBC's play A-Rock Balls for the No. 1 seed. As of Thursday morning, Higgins was on their bench behind Konata Mumpfield. \"Lineups lock at kickoff,\" a league source said. \"Usually.\""
+   ],
+   "posted": "2026-12-10T10:00:00-05:00"
+  },
+  {
    "id": "beat-20261209-am",
    "week": 14,
    "tag": "TRADE WIRE",
@@ -1217,19 +1230,6 @@
     "Trust The Process beat Rat 148.9 to 93.9 behind 42 from Rhamondre Stevenson, and John Reese now leads The Man vs The Mouse 6-2. The Stone Cold Dons beat Big Dabolls 132.84 to 108.22 (Blake Corum 28.5, Dak Prescott 25.54), which ties The Battle For The Park 3-3, with the two sides separated by 2.0 points over six games. Holden Wright beat The Park 148.4 to 80.44 on 43 from DeVonta Smith in the Corporate Bowl, though Matthew Reese still leads that series 5-3.",
     "Team Goobz dropped the week-high 155.34 on The Overload in the Uck Bowl (D'Andre Swift 29.2, Bijan Robinson 26.3), wasting Chuba Hubbard's 44. Vert beat A-Rock Balls 133.56 to 70.3 in the Cardio Bowl, and Alex Reese's best lineup would have been 102.1, with T.J. Hockenson's 18.3 on the bench. That 31.8 was the biggest bench crime of the week.",
     "The O'Dons took the Living Room Bowl 137.04 to 132.46. John Francis wasted 48.2 from Jahmyr Gibbs by benching Michael Mayer (18.3) and starting Matthew Golden (4.9). His best lineup, 145.86, wins that game. The Keyboard Bowl went to lukas bosefski, and that one made the record book."
-   ]
-  },
-  {
-   "id": "record-book-20261208",
-   "week": 12,
-   "tag": "RECORD BOOK",
-   "hot": false,
-   "posted": "2026-12-08T10:16:00-05:00",
-   "title": "Jalen rams me score 54.7 with 24.42 of Cam Ward on the bench",
-   "dek": "Brighton Caushaj's Week 12 total is the fifth-lowest in league history, and the DBC's 82.62-point win is the fourth-biggest blowout ever. Then he posted the Week 13 high.",
-   "body": [
-    "Week 12, the Keyboard Bowl: lukas bosefski's DBC's 137.32, Jalen rams me 54.7. Brighton started Matthew Stafford, who scored 3.6, and benched Cam Ward, who scored 24.42. Darren Waller added 2.4 and the Packers D/ST 2. The 54.7 is the fifth-lowest score the league has ever seen, and the 82.62-point margin is the fourth-biggest blowout in the record book.",
-    "It's Brighton's second entry on the all-time low list this season, after the 51.84 in Week 1. The bounce-back: in Week 13 Ward started and scored 26.1, Zach Charbonnet added 26.5, and Jalen rams me posted the week-high 131.3 over the Stone Cold Dons. At 6-7, Brighton is alive at 18.5% and plays Team Goobz with the season on the line."
    ]
   }
  ],
@@ -5963,6 +5963,19 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "record-book-20261208",
+   "week": 12,
+   "tag": "RECORD BOOK",
+   "hot": false,
+   "posted": "2026-12-08T10:16:00-05:00",
+   "title": "Jalen rams me score 54.7 with 24.42 of Cam Ward on the bench",
+   "dek": "Brighton Caushaj's Week 12 total is the fifth-lowest in league history, and the DBC's 82.62-point win is the fourth-biggest blowout ever. Then he posted the Week 13 high.",
+   "body": [
+    "Week 12, the Keyboard Bowl: lukas bosefski's DBC's 137.32, Jalen rams me 54.7. Brighton started Matthew Stafford, who scored 3.6, and benched Cam Ward, who scored 24.42. Darren Waller added 2.4 and the Packers D/ST 2. The 54.7 is the fifth-lowest score the league has ever seen, and the 82.62-point margin is the fourth-biggest blowout in the record book.",
+    "It's Brighton's second entry on the all-time low list this season, after the 51.84 in Week 1. The bounce-back: in Week 13 Ward started and scored 26.1, Zach Charbonnet added 26.5, and Jalen rams me posted the week-high 131.3 over the Stone Cold Dons. At 6-7, Brighton is alive at 18.5% and plays Team Goobz with the season on the line."
+   ]
+  },
   {
    "id": "trade-desk-20261208",
    "week": 13,
