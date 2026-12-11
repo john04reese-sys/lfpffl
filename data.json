@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 10, 2026",
+  "updated": "Dec 11, 2026",
   "week": 13,
   "next": 14,
   "season": 2026
@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "gameday-20261211",
+   "week": 14,
+   "tag": "RECAP",
+   "hot": true,
+   "title": "Goobz and Trust The Process take Thursday leads into bubble Sunday",
+   "dek": "Both bubble teams lead after Vikings-Patriots, and both opponents still have all nine starters to play.",
+   "body": [
+    "Team Goobz lead Jalen rams me 15.3-0 behind Justin Jefferson, who scored 15.3 on a 19.8 projection. Trust The Process lead Big Dabolls 13.5-0 on Rhamondre Stevenson's 7.5, about half his 13.87 average, and 6 from Will Reichard. The Patriots D/ST scored 11 on their bench; the Lions D/ST starts Sunday.",
+    "Elsewhere, The Park started Kirk Cousins (4.54) with Drake Maye listed out and still lead Rat 24.24-0. Rat's Jordan Mason scored 11 on the bench. Stone Cold Dons got 13 from the Vikings D/ST against the O'Dons, and The Overload got 9.4 from Romeo Doubs, who is active and sitting in their IR slot. \"We're aware,\" a team source said."
+   ],
+   "posted": "2026-12-11T11:12:44-05:00"
+  },
+  {
    "id": "beat-20261210-pm",
    "week": 14,
    "tag": "THROWBACK",
@@ -1215,20 +1228,6 @@
     "The Overload lost to Rat 126.62 to 119.68 and fell to 5-8, which ended their season. On the bench: kicker Chad Ryland with 16 points, while Chase McLaughlin started and kicked 10. Also on the bench: Marvin Harrison Jr. with 8.8, while Makai Lemon started at flex and scored 5.1. Optimal lineup: 129.38. Rat scored 126.62. Trevor Illson got eliminated by a kicker decision. A KICKER DECISION.",
     "Vert's version was worse. Rome Odunze scored 29.9 on the bench. RJ Harvey scored 17.6 on the bench. Kyren Williams started and scored 2.5, and Cam Little kicked 3. Vert lost to Big Dabolls 112.76 to 103.7 with 32.9 points rotting on the pine. Instead of 10-3 and tied at the top, Vert are 9-4 with 1.1% No. 1 seed odds. Trust The Process (Josh Downs, 16.6 on the bench) was the third team to lose a game its best lineup would have won.",
     "The week's biggest bench crime actually belongs to Team Goobz, who left 33.4 on the bench (Tyler Allgeier scored 21.8 there while D'Andre Swift posted 3.5) and still beat A-Rock Balls 114.02 to 72.7. Justin Jefferson's 40.9 covers a lot of sins."
-   ]
-  },
-  {
-   "id": "top-seed-20261208",
-   "week": 13,
-   "tag": "NO. 1 SEED",
-   "hot": false,
-   "posted": "2026-12-08T10:18:00-05:00",
-   "title": "LSD hold the DBC's to 74.22; the No. 1 seed comes down to a tiebreaker",
-   "dek": "lukas bosefski is 10-3 and owns the head-to-head over Zach. ESPN also has his team as a 20.5-point underdog to a 3-10 team.",
-   "body": [
-    "Aaron Rodgers LSD beat the DBC's 121.56 to 74.22 behind Caleb Williams (21.16) and Khalil Shakir (20). The DBC's got 2 from Jalen Coker and zero from the Commanders D/ST, a week after those two combined for 48.2.",
-    "The DBC's are still the No. 1 seed at 10-3 because they beat the O'Dons 104.2 to 74.82 in Week 3, and the league breaks ties by head-to-head. But they've averaged 92.9 over the last three weeks, ahead of only Big Dabolls (89.7) among the six clinched teams, and ESPN projects them for 94.4 against A-Rock Balls (114.9). Win and lukas keeps the top seed. Lose while the O'Dons beat the Stone Cold Dons, and it's Zach's. Odds: O'Dons 64.6%, DBC's 34.3%, Vert 1.1%.",
-    "LSD, meanwhile, have won two straight, average 132.4 over the last three weeks and sit fourth in the power rankings. Nobody wants to see them in the quarterfinals."
    ]
   }
  ],
@@ -5962,6 +5961,20 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "top-seed-20261208",
+   "week": 13,
+   "tag": "NO. 1 SEED",
+   "hot": false,
+   "posted": "2026-12-08T10:18:00-05:00",
+   "title": "LSD hold the DBC's to 74.22; the No. 1 seed comes down to a tiebreaker",
+   "dek": "lukas bosefski is 10-3 and owns the head-to-head over Zach. ESPN also has his team as a 20.5-point underdog to a 3-10 team.",
+   "body": [
+    "Aaron Rodgers LSD beat the DBC's 121.56 to 74.22 behind Caleb Williams (21.16) and Khalil Shakir (20). The DBC's got 2 from Jalen Coker and zero from the Commanders D/ST, a week after those two combined for 48.2.",
+    "The DBC's are still the No. 1 seed at 10-3 because they beat the O'Dons 104.2 to 74.82 in Week 3, and the league breaks ties by head-to-head. But they've averaged 92.9 over the last three weeks, ahead of only Big Dabolls (89.7) among the six clinched teams, and ESPN projects them for 94.4 against A-Rock Balls (114.9). Win and lukas keeps the top seed. Lose while the O'Dons beat the Stone Cold Dons, and it's Zach's. Odds: O'Dons 64.6%, DBC's 34.3%, Vert 1.1%.",
+    "LSD, meanwhile, have won two straight, average 132.4 over the last three weeks and sit fourth in the power rankings. Nobody wants to see them in the quarterfinals."
+   ]
+  },
   {
    "id": "w12-recap-20261208",
    "week": 12,
