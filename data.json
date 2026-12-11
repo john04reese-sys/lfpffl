@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261211-am",
+   "week": 14,
+   "tag": "THROWBACK",
+   "hot": false,
+   "title": "Dec. 14, 2025: The O'Dons bench 44.3 points of Trevor Lawrence, and a 6-8 champion is born",
+   "dek": "Trevor Illson's 6-8, seventh-seeded Overload beat the 10-4, second-seeded Fighting O'Dons 118.96 to 112.30 in the 2025 quarterfinals.",
+   "body": [
+    "Zach O'Donoghue had the better team and, it turned out, the better quarterback. He started Joe Burrow, who scored 5.5. Trevor Lawrence scored 44.3 on his bench. That one swap was worth 38.8 points and would have won the game 151.10 to 118.96. Instead Jameson Williams went for 26.4, Mike Evans added 19.2 from the flex, and The Overload moved on by 6.66.",
+    "It was the first of three straight playoff wins: 105.52 to 103.70 over The Park in the semifinal, then 113.72 to 94.48 over The DBC's for the title. A year later the O'Dons are 10-3 on a nine-game win streak, and the defending champions are 5-8 and eliminated. The universe appears to be settling up."
+   ],
+   "posted": "2026-12-11T11:15:00-05:00"
+  },
+  {
    "id": "gameday-20261211",
    "week": 14,
    "tag": "RECAP",
@@ -1214,20 +1227,6 @@
     "The Fighting O'Dons haven't lost since Week 4. Nine straight wins, Week 5 through Week 13, ties Brighton Caushaj's league record from 2025. It wasn't pretty: 99.54 points, 1.9 from Chris Olave, and Saquon Barkley (23.8), CeeDee Lamb (20.9) and Bucky Irving (20.8) dragging it over the line.",
     "Trust The Process lost by 3.72, and here's the crime scene. Omarion Hampton started and scored 4.9. Josh Downs sat on the bench and scored 16.6. That one swap is an 11.7-point swing, and John Reese's best possible lineup was 111.52. That's a win thrown in the trash in a playoff race that's going to be decided by one game.",
     "Zach is 10-3 with a league-best 1,672.8 points and a 116-53 all-play record, and he's 64.6% to grab the No. 1 seed. The streak record is shared for now. The 3-10 Stone Cold Dons are all that stands between him and ten in a row."
-   ]
-  },
-  {
-   "id": "bench-crime-20261208",
-   "week": 13,
-   "tag": "BENCH CRIME",
-   "hot": true,
-   "posted": "2026-12-08T10:19:00-05:00",
-   "title": "The Overload eliminated by their own bench; Vert sat 29.9 from Rome Odunze",
-   "dek": "Trevor Illson's best lineup beats Rat. Samuel Vert's beats Big Dabolls by 23.84. Three teams lost Week 13 games their rosters had already won.",
-   "body": [
-    "The Overload lost to Rat 126.62 to 119.68 and fell to 5-8, which ended their season. On the bench: kicker Chad Ryland with 16 points, while Chase McLaughlin started and kicked 10. Also on the bench: Marvin Harrison Jr. with 8.8, while Makai Lemon started at flex and scored 5.1. Optimal lineup: 129.38. Rat scored 126.62. Trevor Illson got eliminated by a kicker decision. A KICKER DECISION.",
-    "Vert's version was worse. Rome Odunze scored 29.9 on the bench. RJ Harvey scored 17.6 on the bench. Kyren Williams started and scored 2.5, and Cam Little kicked 3. Vert lost to Big Dabolls 112.76 to 103.7 with 32.9 points rotting on the pine. Instead of 10-3 and tied at the top, Vert are 9-4 with 1.1% No. 1 seed odds. Trust The Process (Josh Downs, 16.6 on the bench) was the third team to lose a game its best lineup would have won.",
-    "The week's biggest bench crime actually belongs to Team Goobz, who left 33.4 on the bench (Tyler Allgeier scored 21.8 there while D'Andre Swift posted 3.5) and still beat A-Rock Balls 114.02 to 72.7. Justin Jefferson's 40.9 covers a lot of sins."
    ]
   }
  ],
@@ -5961,6 +5960,20 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "bench-crime-20261208",
+   "week": 13,
+   "tag": "BENCH CRIME",
+   "hot": true,
+   "posted": "2026-12-08T10:19:00-05:00",
+   "title": "The Overload eliminated by their own bench; Vert sat 29.9 from Rome Odunze",
+   "dek": "Trevor Illson's best lineup beats Rat. Samuel Vert's beats Big Dabolls by 23.84. Three teams lost Week 13 games their rosters had already won.",
+   "body": [
+    "The Overload lost to Rat 126.62 to 119.68 and fell to 5-8, which ended their season. On the bench: kicker Chad Ryland with 16 points, while Chase McLaughlin started and kicked 10. Also on the bench: Marvin Harrison Jr. with 8.8, while Makai Lemon started at flex and scored 5.1. Optimal lineup: 129.38. Rat scored 126.62. Trevor Illson got eliminated by a kicker decision. A KICKER DECISION.",
+    "Vert's version was worse. Rome Odunze scored 29.9 on the bench. RJ Harvey scored 17.6 on the bench. Kyren Williams started and scored 2.5, and Cam Little kicked 3. Vert lost to Big Dabolls 112.76 to 103.7 with 32.9 points rotting on the pine. Instead of 10-3 and tied at the top, Vert are 9-4 with 1.1% No. 1 seed odds. Trust The Process (Josh Downs, 16.6 on the bench) was the third team to lose a game its best lineup would have won.",
+    "The week's biggest bench crime actually belongs to Team Goobz, who left 33.4 on the bench (Tyler Allgeier scored 21.8 there while D'Andre Swift posted 3.5) and still beat A-Rock Balls 114.02 to 72.7. Justin Jefferson's 40.9 covers a lot of sins."
+   ]
+  },
   {
    "id": "top-seed-20261208",
    "week": 13,
