@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 11, 2026",
+  "updated": "Dec 12, 2026",
   "week": 13,
   "next": 14,
   "season": 2026
@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261212-am",
+   "week": 14,
+   "tag": "BEAT REPORT",
+   "hot": true,
+   "title": "Trust The Process bring two of everything to win-and-in Sunday",
+   "dek": "John Reese's roster heads into the Big Dabolls game with two kickers, two defenses and two tight ends separated by 0.21 points a game.",
+   "body": [
+    "Trust The Process (6-7) lead Big Dabolls 13.5-0 after Thursday, and the roster looks built for a flood. Darren Waller, added Wednesday, averages 8.58 a game and scored 12.1 last week. Tucker Kraft, the starter, averages 8.37 and scored 3.7. Justin Tucker (9.0) sits behind Will Reichard (9.77), and the Patriots D/ST put 11 on the bench Thursday while the Lions D/ST waits for Sunday.",
+    "\"We like options,\" a team source said. Waller is listed questionable, which may settle one of the three debates. The other two were settled at kickoff Thursday, one of them by 11 points."
+   ],
+   "posted": "2026-12-12T12:20:00-05:00"
+  },
+  {
    "id": "beat-20261211-am",
    "week": 14,
    "tag": "THROWBACK",
@@ -1213,20 +1226,6 @@
     "Here's the board after Week 13. The DBC's (10-3), Fighting O'Dons (10-3), Vert (9-4), Big Dabolls (8-5), Aaron Rodgers LSD (8-5) and Rat (7-6) are in. Rat locked it up by beating The Overload. The Overload, Stone Cold Dons, The Park and A-Rock Balls are done.",
     "That leaves Team Goobz (7-6, seed 7), Trust The Process (6-7, seed 8), The anomaly’s (6-7, seed 9) and Jalen rams me (6-7, seed 10) fighting for two spots. Goobz play Jalen head-to-head: Goobz win and they're in, Jalen lose and they're out. Trust The Process are in with a win over Big Dabolls. The anomaly’s have to beat Vert AND get help, and so does Jalen. Our 20,000 simulations: Goobz 86.7%, Trust The Process 78.4%, Jalen 18.5%, The anomaly’s 16.3%.",
     "Goobz and Trust The Process even survive a loss in some scenarios, because of the head-to-head wins they banked earlier. The anomaly’s and Jalen get no mulligan. Lose and the season is over. Win your damn game."
-   ]
-  },
-  {
-   "id": "w13-recap-20261208",
-   "week": 13,
-   "tag": "WEEK 13",
-   "hot": true,
-   "posted": "2026-12-08T10:20:00-05:00",
-   "title": "NINE. The O'Dons tie the league's longest win streak by 3.72 points",
-   "dek": "Zach O'Donoghue beat Trust The Process 99.54 to 95.82 for his ninth straight win, matching Brighton Caushaj's 2025 run, while John Reese had Josh Downs on the bench.",
-   "body": [
-    "The Fighting O'Dons haven't lost since Week 4. Nine straight wins, Week 5 through Week 13, ties Brighton Caushaj's league record from 2025. It wasn't pretty: 99.54 points, 1.9 from Chris Olave, and Saquon Barkley (23.8), CeeDee Lamb (20.9) and Bucky Irving (20.8) dragging it over the line.",
-    "Trust The Process lost by 3.72, and here's the crime scene. Omarion Hampton started and scored 4.9. Josh Downs sat on the bench and scored 16.6. That one swap is an 11.7-point swing, and John Reese's best possible lineup was 111.52. That's a win thrown in the trash in a playoff race that's going to be decided by one game.",
-    "Zach is 10-3 with a league-best 1,672.8 points and a 116-53 all-play record, and he's 64.6% to grab the No. 1 seed. The streak record is shared for now. The 3-10 Stone Cold Dons are all that stands between him and ten in a row."
    ]
   }
  ],
@@ -5960,6 +5959,20 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "w13-recap-20261208",
+   "week": 13,
+   "tag": "WEEK 13",
+   "hot": true,
+   "posted": "2026-12-08T10:20:00-05:00",
+   "title": "NINE. The O'Dons tie the league's longest win streak by 3.72 points",
+   "dek": "Zach O'Donoghue beat Trust The Process 99.54 to 95.82 for his ninth straight win, matching Brighton Caushaj's 2025 run, while John Reese had Josh Downs on the bench.",
+   "body": [
+    "The Fighting O'Dons haven't lost since Week 4. Nine straight wins, Week 5 through Week 13, ties Brighton Caushaj's league record from 2025. It wasn't pretty: 99.54 points, 1.9 from Chris Olave, and Saquon Barkley (23.8), CeeDee Lamb (20.9) and Bucky Irving (20.8) dragging it over the line.",
+    "Trust The Process lost by 3.72, and here's the crime scene. Omarion Hampton started and scored 4.9. Josh Downs sat on the bench and scored 16.6. That one swap is an 11.7-point swing, and John Reese's best possible lineup was 111.52. That's a win thrown in the trash in a playoff race that's going to be decided by one game.",
+    "Zach is 10-3 with a league-best 1,672.8 points and a 116-53 all-play record, and he's 64.6% to grab the No. 1 seed. The streak record is shared for now. The 3-10 Stone Cold Dons are all that stands between him and ten in a row."
+   ]
+  },
   {
    "id": "bench-crime-20261208",
    "week": 13,
