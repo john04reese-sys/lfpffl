@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 12, 2026",
+  "updated": "Dec 13, 2026",
   "week": 13,
   "next": 14,
   "season": 2026
@@ -1117,6 +1117,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261213-am",
+   "week": 14,
+   "tag": "BEAT REPORT",
+   "hot": true,
+   "title": "The Overload's best receiver this week is healthy, and on IR",
+   "dek": "Romeo Doubs has already scored 9.4 points from the IR slot, where they count for nothing.",
+   "body": [
+    "The Overload were eliminated last week, but they still play Aaron Rodgers LSD today, and the scoreboard already has a problem. Romeo Doubs, listed by ESPN as active, has already played this week from The Overload's IR slot and scored 9.4 points, above his 8.9 season average. The Overload are at 0.00.",
+    "\"We're aware,\" a team source said. The Overload were projected to win 119.7 to 116.9, with LSD, already in at 8-5, still playing for seeding. That's a 2.8-point edge, and 9.4 points in storage."
+   ],
+   "posted": "2026-12-13T12:47:00-05:00"
+  },
+  {
    "id": "beat-20261212-am",
    "week": 14,
    "tag": "BEAT REPORT",
@@ -1193,40 +1206,6 @@
     "For Brighton it's trade No. 28 and a reunion: he shipped Hall (12.9 a game) to Zach on Nov. 10. Barkley (9.67) starts next to Zach Charbonnet and Hall goes in at flex, 25.9 projected between them, for a 6-7 team that has to beat Goobz Sunday and needs Vert to beat The anomaly's. \"We never stopped loving Breece,\" a team source said. \"We just needed to see other running backs.\""
    ],
    "posted": "2026-12-09T10:27:00-05:00"
-  },
-  {
-   "id": "tiebreakers-20261208",
-   "week": 14,
-   "tag": "PLAYOFF PICTURE",
-   "hot": true,
-   "title": "How ESPN breaks ties, and every path to the last three spots",
-   "dek": "Five teams, three playoff spots, one week, and a tiebreaker that cares about who you beat, not how much you scored.",
-   "body": [
-    "THE RULE. Ties go to head-to-head record among the tied teams, but only if they all played each other the same number of times. If they didn't, or the head-to-head is still even, total points scored decides it. In a three-way or bigger tie, ESPN picks one seed at a time, then starts over at head-to-head with whoever's left. That's why Lukas is No. 1 over Zach (beat him in Week 3) despite 154.58 fewer points, and why Matt is 13th over Alex despite scoring less.",
-    "THE CATCH. Rivals play twice. Rat and Trust The Process split The Man vs The Mouse 1-1, so any tie involving both of them skips head-to-head entirely and goes straight to points. Every other pair played once.",
-    "LOCKED IN: The DBC's, O'Dons, Vert, Big Dabolls and LSD. ELIMINATED: The Overload, Stone Cold Dons, The Park and A-Rock Balls.",
-    "RAT (7-6, vs. The Park): Win and in. Lose and still in if Big Dabolls beat Trust The Process. If Rat loses and TTP wins, Rat needs Goobz and Vert to both win, or it's over.",
-    "TEAM GOOBZ (7-6, vs. Jalen rams me): Win and in. Lose and still in unless Rat, Trust The Process and Vert all win. If Goobz loses and The anomaly's win, Goobz's 37.78-point lead over them in season points can decide it, so every point Sunday counts.",
-    "TRUST THE PROCESS (6-7, vs. Big Dabolls): Win and in. Lose and still in if Goobz and Vert both win; TTP would sneak in at 6-8 because they're 3-0 against every other 6-8 team.",
-    "THE ANOMALY'S (6-7, vs. Vert): Must win. Then in if Big Dabolls beat TTP. If TTP also wins, they need Rat to lose and to stay ahead of TTP in total points (up 23.70 right now).",
-    "JALEN RAMS ME (6-7, at Goobz): Beat Goobz and have Vert beat The anomaly's, and Brighton's in. Anything else and the 25-trade season ends Sunday.",
-    "Vert vs. The anomaly's touches three teams' fates. Somewhere Sam Vert is being lobbied from four directions."
-   ],
-   "posted": "2026-12-08T10:55:00-05:00"
-  },
-  {
-   "id": "w13-bubble-20261208",
-   "week": 14,
-   "tag": "PLAYOFF PICTURE",
-   "hot": true,
-   "posted": "2026-12-08T10:21:00-05:00",
-   "title": "Win and in: Goobz and Trust The Process control the last two doors",
-   "dek": "Six teams have clinched, four are dead, and Week 14 settles seeds 7 and 8 between four teams separated by one game.",
-   "body": [
-    "Here's the board after Week 13. The DBC's (10-3), Fighting O'Dons (10-3), Vert (9-4), Big Dabolls (8-5), Aaron Rodgers LSD (8-5) and Rat (7-6) are in. Rat locked it up by beating The Overload. The Overload, Stone Cold Dons, The Park and A-Rock Balls are done.",
-    "That leaves Team Goobz (7-6, seed 7), Trust The Process (6-7, seed 8), The anomaly’s (6-7, seed 9) and Jalen rams me (6-7, seed 10) fighting for two spots. Goobz play Jalen head-to-head: Goobz win and they're in, Jalen lose and they're out. Trust The Process are in with a win over Big Dabolls. The anomaly’s have to beat Vert AND get help, and so does Jalen. Our 20,000 simulations: Goobz 86.7%, Trust The Process 78.4%, Jalen 18.5%, The anomaly’s 16.3%.",
-    "Goobz and Trust The Process even survive a loss in some scenarios, because of the head-to-head wins they banked earlier. The anomaly’s and Jalen get no mulligan. Lose and the season is over. Win your damn game."
-   ]
   }
  ],
  "storylines": [
@@ -5959,6 +5938,40 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "tiebreakers-20261208",
+   "week": 14,
+   "tag": "PLAYOFF PICTURE",
+   "hot": true,
+   "title": "How ESPN breaks ties, and every path to the last three spots",
+   "dek": "Five teams, three playoff spots, one week, and a tiebreaker that cares about who you beat, not how much you scored.",
+   "body": [
+    "THE RULE. Ties go to head-to-head record among the tied teams, but only if they all played each other the same number of times. If they didn't, or the head-to-head is still even, total points scored decides it. In a three-way or bigger tie, ESPN picks one seed at a time, then starts over at head-to-head with whoever's left. That's why Lukas is No. 1 over Zach (beat him in Week 3) despite 154.58 fewer points, and why Matt is 13th over Alex despite scoring less.",
+    "THE CATCH. Rivals play twice. Rat and Trust The Process split The Man vs The Mouse 1-1, so any tie involving both of them skips head-to-head entirely and goes straight to points. Every other pair played once.",
+    "LOCKED IN: The DBC's, O'Dons, Vert, Big Dabolls and LSD. ELIMINATED: The Overload, Stone Cold Dons, The Park and A-Rock Balls.",
+    "RAT (7-6, vs. The Park): Win and in. Lose and still in if Big Dabolls beat Trust The Process. If Rat loses and TTP wins, Rat needs Goobz and Vert to both win, or it's over.",
+    "TEAM GOOBZ (7-6, vs. Jalen rams me): Win and in. Lose and still in unless Rat, Trust The Process and Vert all win. If Goobz loses and The anomaly's win, Goobz's 37.78-point lead over them in season points can decide it, so every point Sunday counts.",
+    "TRUST THE PROCESS (6-7, vs. Big Dabolls): Win and in. Lose and still in if Goobz and Vert both win; TTP would sneak in at 6-8 because they're 3-0 against every other 6-8 team.",
+    "THE ANOMALY'S (6-7, vs. Vert): Must win. Then in if Big Dabolls beat TTP. If TTP also wins, they need Rat to lose and to stay ahead of TTP in total points (up 23.70 right now).",
+    "JALEN RAMS ME (6-7, at Goobz): Beat Goobz and have Vert beat The anomaly's, and Brighton's in. Anything else and the 25-trade season ends Sunday.",
+    "Vert vs. The anomaly's touches three teams' fates. Somewhere Sam Vert is being lobbied from four directions."
+   ],
+   "posted": "2026-12-08T10:55:00-05:00"
+  },
+  {
+   "id": "w13-bubble-20261208",
+   "week": 14,
+   "tag": "PLAYOFF PICTURE",
+   "hot": true,
+   "posted": "2026-12-08T10:21:00-05:00",
+   "title": "Win and in: Goobz and Trust The Process control the last two doors",
+   "dek": "Six teams have clinched, four are dead, and Week 14 settles seeds 7 and 8 between four teams separated by one game.",
+   "body": [
+    "Here's the board after Week 13. The DBC's (10-3), Fighting O'Dons (10-3), Vert (9-4), Big Dabolls (8-5), Aaron Rodgers LSD (8-5) and Rat (7-6) are in. Rat locked it up by beating The Overload. The Overload, Stone Cold Dons, The Park and A-Rock Balls are done.",
+    "That leaves Team Goobz (7-6, seed 7), Trust The Process (6-7, seed 8), The anomaly’s (6-7, seed 9) and Jalen rams me (6-7, seed 10) fighting for two spots. Goobz play Jalen head-to-head: Goobz win and they're in, Jalen lose and they're out. Trust The Process are in with a win over Big Dabolls. The anomaly’s have to beat Vert AND get help, and so does Jalen. Our 20,000 simulations: Goobz 86.7%, Trust The Process 78.4%, Jalen 18.5%, The anomaly’s 16.3%.",
+    "Goobz and Trust The Process even survive a loss in some scenarios, because of the head-to-head wins they banked earlier. The anomaly’s and Jalen get no mulligan. Lose and the season is over. Win your damn game."
+   ]
+  },
   {
    "id": "w13-recap-20261208",
    "week": 13,
