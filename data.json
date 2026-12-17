@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 15, 2026",
+  "updated": "Dec 17, 2026",
   "week": 14,
   "next": 15,
   "season": 2026
@@ -1157,6 +1157,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261217-am",
+   "week": 15,
+   "tag": "RUMOR MILL",
+   "hot": true,
+   "title": "Goobz flip kickers for the playoffs, and Drew Stevens' camp is unhappy",
+   "dek": "Jason Sanders scored 18 on the bench in a 1.08-point loss. Now he starts against the O'Dons, and Stevens sits.",
+   "body": [
+    "Team Goobz have made a change at kicker for their quarterfinal against the Fighting O'Dons, and sources say the Drew Stevens side of the special-teams room did not take it quietly. Stevens started Weeks 13 and 14 and scored 10 in each. Jason Sanders scored 18 on the bench in Week 14, when Goobz lost by 1.08.",
+    "\"He made his kicks,\" one league source said of Stevens. \"Apparently that's not the job.\" Sanders projects 13.2 to Stevens' 10.8. Goobz open tonight with the 49ers D/ST at the Chargers, against a team that has won 10 straight and beat them by 58.38 in Week 2."
+   ],
+   "posted": "2026-12-17T10:05:00-05:00"
+  },
+  {
    "id": "beat-20261215-am",
    "week": 14,
    "tag": "RECAP",
@@ -1250,20 +1263,6 @@
     "lukas bosefski's DBC's beat A-Rock Balls 113.94 to 88.86 behind Jared Goff's 25.8, finished 11-3 and took the No. 1 seed on head-to-head over the Fighting O'Dons. Their reward is The anomaly's, who project 112.4 to The DBC's 110.7. That's the lowest projection of the eight playoff teams, and it belongs to the top seed.",
     "The numbers have been yelling about this for weeks. The DBC's all-play record is 101-81. Their luck is +3.23 wins, the most in the league. Their rest-of-season roster ranks 11th of 14. They're eighth in the Wire's power rankings.",
     "The rest of the quarterfinals: No. 2 Fighting O'Dons vs No. 7 Team Goobz, the two best projections of the week (133.9 to 130.7). No. 4 Vert vs No. 5 Aaron Rodgers LSD (129.6 to 123.7). No. 3 Big Dabolls vs No. 6 Rat, where the six seed is favored, 128.4 to 121.5."
-   ],
-   "posted": "2026-12-15T11:31:00-05:00"
-  },
-  {
-   "id": "wk14-tradewire",
-   "week": 14,
-   "tag": "TRADE WIRE",
-   "hot": false,
-   "title": "Two late deals: Jacobs to the O'Dons, McBride to LSD",
-   "dek": "Zach O'Donoghue turned Saquon Barkley and Breece Hall into Josh Jacobs. Holden Wright sent four players to The DBC's for Bhayshul Tuten and Trey McBride.",
-   "body": [
-    "Dec. 8: The Fighting O'Dons got Josh Jacobs from Jalen rams me for Saquon Barkley and Breece Hall. Jacobs scored 18.1 in his first week. The Wire's lineup model grades it B+ for the O'Dons (+13.1) and C- for Brighton Caushaj (−9.8), whose 28th trade of the season drops his re-graded ledger to −407.1, last in the league.",
-    "Dec. 9: Aaron Rodgers LSD got Bhayshul Tuten and Trey McBride from The DBC's for Jeremiyah Love, Tyler Warren, Tee Higgins and Jacory Croskey-Merritt. Grades: B for LSD (+8.2), B- for The DBC's (+5.8). The first week was rough for the new arrivals: Tuten scored 13.9 on LSD's bench and McBride scored 0.",
-    "With Week 14 in the books, Aaron Rodgers LSD lead the re-graded ledger at +263.0 on six deals. Stone Cold Dons (−252.0) and Jalen rams me (−407.1) sit at the bottom."
    ],
    "posted": "2026-12-15T11:31:00-05:00"
   }
@@ -6040,6 +6039,20 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "wk14-tradewire",
+   "week": 14,
+   "tag": "TRADE WIRE",
+   "hot": false,
+   "title": "Two late deals: Jacobs to the O'Dons, McBride to LSD",
+   "dek": "Zach O'Donoghue turned Saquon Barkley and Breece Hall into Josh Jacobs. Holden Wright sent four players to The DBC's for Bhayshul Tuten and Trey McBride.",
+   "body": [
+    "Dec. 8: The Fighting O'Dons got Josh Jacobs from Jalen rams me for Saquon Barkley and Breece Hall. Jacobs scored 18.1 in his first week. The Wire's lineup model grades it B+ for the O'Dons (+13.1) and C- for Brighton Caushaj (−9.8), whose 28th trade of the season drops his re-graded ledger to −407.1, last in the league.",
+    "Dec. 9: Aaron Rodgers LSD got Bhayshul Tuten and Trey McBride from The DBC's for Jeremiyah Love, Tyler Warren, Tee Higgins and Jacory Croskey-Merritt. Grades: B for LSD (+8.2), B- for The DBC's (+5.8). The first week was rough for the new arrivals: Tuten scored 13.9 on LSD's bench and McBride scored 0.",
+    "With Week 14 in the books, Aaron Rodgers LSD lead the re-graded ledger at +263.0 on six deals. Stone Cold Dons (−252.0) and Jalen rams me (−407.1) sit at the bottom."
+   ],
+   "posted": "2026-12-15T11:31:00-05:00"
+  },
   {
    "id": "beat-20261214-pm",
    "week": 14,
