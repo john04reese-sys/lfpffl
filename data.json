@@ -1,7 +1,7 @@
 {
  "meta": {
   "league": "LFPFFL",
-  "updated": "Dec 17, 2026",
+  "updated": "Dec 19, 2026",
   "week": 14,
   "next": 15,
   "season": 2026
@@ -1157,6 +1157,19 @@
  ],
  "headlines": [
   {
+   "id": "beat-20261219-am",
+   "week": 15,
+   "tag": "BEAT REPORT",
+   "hot": true,
+   "title": "The O'Dons haven't lost since Oct. 4, and nobody will say it",
+   "dek": "Ten straight wins, a league record, and a locker room that now treats the number like a no-hitter.",
+   "body": [
+    "The Fighting O'Dons have not lost since Week 4, when they scored 137.82 and lost anyway. Ten straight wins later, the streak is a league record Zach O'Donoghue owns alone, and sources say it is no longer spoken aloud in the building. One staffer was reportedly moved to the far end of the bench for saying \"eleven.\"",
+    "\"We don't know what you're talking about,\" a team source said. The quarterfinal against Team Goobz, projected 133.9 to 130.7, is already underway. The O'Dons beat Goobz by 58.38 in Week 2. Nobody brought that up either."
+   ],
+   "posted": "2026-12-19T10:44:00-05:00"
+  },
+  {
    "id": "beat-20261217-am",
    "week": 15,
    "tag": "RUMOR MILL",
@@ -1249,20 +1262,6 @@
     "Last week's preview had one piece of advice for The Park: start the right quarterback. Matthew Reese started Kirk Cousins. Cousins scored 4.5. Sam Darnold scored 29.4 on the bench. The Park scored 70.54, the lowest score of the week, and lost to Rat by 49.14, the biggest margin of the week.",
     "Even the optimal lineup (95.36) loses. The Park finish 3-11 with 1,287.8 points, the fewest in the league, and a 54-128 all-play record.",
     "Rat roll into the playoffs on two straight wins behind Carnell Tate (23.2) and Brock Purdy (19.5), and they left DJ Moore's 20 on the bench doing it. Elijah Dembe's 8-6 team is the No. 6 seed and projected to beat No. 3 Big Dabolls, 128.4 to 121.5."
-   ],
-   "posted": "2026-12-15T11:31:00-05:00"
-  },
-  {
-   "id": "wk14-bracket",
-   "week": 14,
-   "tag": "PLAYOFFS",
-   "hot": true,
-   "title": "The No. 1 seed is projected to lose in the first round",
-   "dek": "The DBC's have the best record, the lowest projection of any playoff team and the most luck in the league. The bracket starts Thursday.",
-   "body": [
-    "lukas bosefski's DBC's beat A-Rock Balls 113.94 to 88.86 behind Jared Goff's 25.8, finished 11-3 and took the No. 1 seed on head-to-head over the Fighting O'Dons. Their reward is The anomaly's, who project 112.4 to The DBC's 110.7. That's the lowest projection of the eight playoff teams, and it belongs to the top seed.",
-    "The numbers have been yelling about this for weeks. The DBC's all-play record is 101-81. Their luck is +3.23 wins, the most in the league. Their rest-of-season roster ranks 11th of 14. They're eighth in the Wire's power rankings.",
-    "The rest of the quarterfinals: No. 2 Fighting O'Dons vs No. 7 Team Goobz, the two best projections of the week (133.9 to 130.7). No. 4 Vert vs No. 5 Aaron Rodgers LSD (129.6 to 123.7). No. 3 Big Dabolls vs No. 6 Rat, where the six seed is favored, 128.4 to 121.5."
    ],
    "posted": "2026-12-15T11:31:00-05:00"
   }
@@ -6039,6 +6038,20 @@
   "through": "2026 Week 6"
  },
  "archive": [
+  {
+   "id": "wk14-bracket",
+   "week": 14,
+   "tag": "PLAYOFFS",
+   "hot": true,
+   "title": "The No. 1 seed is projected to lose in the first round",
+   "dek": "The DBC's have the best record, the lowest projection of any playoff team and the most luck in the league. The bracket starts Thursday.",
+   "body": [
+    "lukas bosefski's DBC's beat A-Rock Balls 113.94 to 88.86 behind Jared Goff's 25.8, finished 11-3 and took the No. 1 seed on head-to-head over the Fighting O'Dons. Their reward is The anomaly's, who project 112.4 to The DBC's 110.7. That's the lowest projection of the eight playoff teams, and it belongs to the top seed.",
+    "The numbers have been yelling about this for weeks. The DBC's all-play record is 101-81. Their luck is +3.23 wins, the most in the league. Their rest-of-season roster ranks 11th of 14. They're eighth in the Wire's power rankings.",
+    "The rest of the quarterfinals: No. 2 Fighting O'Dons vs No. 7 Team Goobz, the two best projections of the week (133.9 to 130.7). No. 4 Vert vs No. 5 Aaron Rodgers LSD (129.6 to 123.7). No. 3 Big Dabolls vs No. 6 Rat, where the six seed is favored, 128.4 to 121.5."
+   ],
+   "posted": "2026-12-15T11:31:00-05:00"
+  },
   {
    "id": "wk14-tradewire",
    "week": 14,
